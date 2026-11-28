@@ -1291,18 +1291,6 @@
   ],
   "receipts": [
     {
-      "date": "2026-11-19",
-      "episode": 91,
-      "mode": "dry_run",
-      "kind": "short",
-      "genre": "skyline_anthem",
-      "track": "terrace rain signal",
-      "multipost_dial": "fb,tt,ig",
-      "lanes": {
-        "dsp": "off — DSP_PACK=0 — streaming packs off"
-      }
-    },
-    {
       "date": "2026-11-20",
       "episode": 91,
       "mode": "publish",
@@ -1548,6 +1536,18 @@
         "ig_user": "nixspeech",
         "ig_photo": "published",
         "ig_photo_id": "18135640603815471",
+        "dsp": "off — DSP_PACK=0 — streaming packs off"
+      }
+    },
+    {
+      "date": "2026-11-28",
+      "episode": 100,
+      "mode": "dry_run",
+      "kind": "full",
+      "genre": "melodic_trap",
+      "track": "moonroof confession",
+      "multipost_dial": "fb,tt,ig",
+      "lanes": {
         "dsp": "off — DSP_PACK=0 — streaming packs off"
       }
     }
