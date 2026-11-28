@@ -1,19 +1,28 @@
-# 📋 receipt · EP.099 · 2026-11-27
+# 📋 receipt · EP.099 · 2026-11-28
 
 | | |
 |---|---|
-| track | **wet highway glass** (chart_pop) |
-| mode | dry_run · short |
-| youtube | — · short: — |
+| track | **flirt arithmetic** (chart_pop) |
+| mode | publish · short |
+| youtube | — · short: https://youtu.be/QPTvcY4m228 |
 | multipost dial | `fb,tt,ig` |
-| took | 1189.9 s |
-| run | https://github.com/holymusic1020/yt__songs_a_cong_collections_of_Public_songs_i_liked/actions/runs/46076424993 @ 5c64bac |
+| took | 813.5 s |
+| run | https://github.com/holymusic1020/yt__songs_a_cong_collections_of_Public_songs_i_liked/actions/runs/46173857463 @ 2cd50a3 |
 
 ## lanes
 
 | lane | result |
 |---|---|
 | dsp | off — DSP_PACK=0 — streaming packs off |
+| fb | published |
+| fb_reel_id | 122128909173453777 |
+| ig | published (reel) |
+| ig_media_id | 18014549942989745 |
+| ig_photo | published |
+| ig_photo_id | 18135640603815471 |
+| ig_user | nixspeech |
+| tiktok_publish_id | v_pub_file~v2-1.7713287867124140052 |
+| tt | uploaded → DRAFT (boss publishes in-app) |
 
 ## 🩺 lane audit
 
