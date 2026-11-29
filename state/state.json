@@ -1304,18 +1304,6 @@
   ],
   "receipts": [
     {
-      "date": "2026-11-20",
-      "episode": 92,
-      "mode": "dry_run",
-      "kind": "full",
-      "genre": "baroque_waltz",
-      "track": "tallow on marble",
-      "multipost_dial": "fb,tt,ig",
-      "lanes": {
-        "dsp": "off — DSP_PACK=0 — streaming packs off"
-      }
-    },
-    {
       "date": "2026-11-21",
       "episode": 92,
       "mode": "publish",
@@ -1563,6 +1551,18 @@
         "ig_video": "off — set MULTIPOST_IG_LONG=1 to also post the long video to IG",
         "ig_photo": "published",
         "ig_photo_id": "18106580636039794",
+        "dsp": "off — DSP_PACK=0 — streaming packs off"
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "episode": 101,
+      "mode": "dry_run",
+      "kind": "short",
+      "genre": "summer_rap",
+      "track": "humid dashboard",
+      "multipost_dial": "fb,tt,ig",
+      "lanes": {
         "dsp": "off — DSP_PACK=0 — streaming packs off"
       }
     }
