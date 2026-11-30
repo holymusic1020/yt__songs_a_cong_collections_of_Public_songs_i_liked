@@ -1,19 +1,28 @@
-# 📋 receipt · EP.101 · 2026-11-29
+# 📋 receipt · EP.101 · 2026-11-30
 
 | | |
 |---|---|
-| track | **humid dashboard** (summer_rap) |
-| mode | dry_run · short |
-| youtube | — · short: — |
+| track | **humid overpass static** (summer_rap) |
+| mode | publish · short |
+| youtube | — · short: https://youtu.be/ThdozV72chk |
 | multipost dial | `fb,tt,ig` |
-| took | 791.8 s |
-| run | https://github.com/holymusic1020/yt__songs_a_cong_collections_of_Public_songs_i_liked/actions/runs/46312388007 @ dbeb1bb |
+| took | 1836.2 s |
+| run | https://github.com/holymusic1020/yt__songs_a_cong_collections_of_Public_songs_i_liked/actions/runs/46535059703 @ 8699c80 |
 
 ## lanes
 
 | lane | result |
 |---|---|
 | dsp | off — DSP_PACK=0 — streaming packs off |
+| fb | published |
+| fb_reel_id | 122129284791453777 |
+| ig | published (reel) |
+| ig_media_id | 18342829543274007 |
+| ig_photo | published |
+| ig_photo_id | 18116219447234161 |
+| ig_user | nixspeech |
+| tiktok_publish_id | v_pub_file~v2-1.7714111167714871317 |
+| tt | uploaded → DRAFT (boss publishes in-app) |
 
 ## 🩺 lane audit
 
