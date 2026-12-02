@@ -1,5 +1,5 @@
 {
-  "episode": 101,
+  "episode": 102,
   "history": [
     {
       "episode": 1,
@@ -1313,33 +1313,22 @@
       "publish_at": "immediate",
       "short_publish_at": "2026-12-01T02:23:11Z",
       "at": "2026-11-30T23:31:48+00:00"
+    },
+    {
+      "episode": 102,
+      "kind": "full",
+      "youtube_id": "X3mFsMwSp28",
+      "video_id": "X3mFsMwSp28",
+      "short_id": "pAr6TMbzqRA",
+      "title": "damp marble parlor — Nix Speech (official audio)",
+      "name": "damp marble parlor",
+      "genre": "phonk_mafia",
+      "publish_at": "2026-12-02T10:11:09Z",
+      "short_publish_at": "2026-12-02T10:46:47Z",
+      "at": "2026-12-02T08:08:23+00:00"
     }
   ],
   "receipts": [
-    {
-      "date": "2026-11-23",
-      "episode": 94,
-      "mode": "publish",
-      "kind": "full",
-      "genre": "orbit_trap",
-      "track": "am balcony fog",
-      "multipost_dial": "fb,tt,ig",
-      "lanes": {
-        "fb": "published",
-        "fb_reel_id": "122128044657453777",
-        "fb_video": "published",
-        "fb_video_id": "1147826051478301",
-        "tt": "uploaded → DRAFT (boss publishes in-app)",
-        "tiktok_publish_id": "v_pub_file~v2-1.7711493569219053569",
-        "ig": "published (reel)",
-        "ig_media_id": "18030226784876639",
-        "ig_user": "nixspeech",
-        "ig_video": "off — set MULTIPOST_IG_LONG=1 to also post the long video to IG",
-        "ig_photo": "published",
-        "ig_photo_id": "18415223884094437",
-        "dsp": "off — DSP_PACK=0 — streaming packs off"
-      }
-    },
     {
       "date": "2026-11-24",
       "episode": 95,
@@ -1564,6 +1553,30 @@
       "track": "cold brass parlor",
       "multipost_dial": "fb,tt,ig",
       "lanes": {
+        "dsp": "off — DSP_PACK=0 — streaming packs off"
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "episode": 102,
+      "mode": "publish",
+      "kind": "full",
+      "genre": "phonk_mafia",
+      "track": "damp marble parlor",
+      "multipost_dial": "fb,tt,ig",
+      "lanes": {
+        "fb": "published",
+        "fb_reel_id": "122129574087453777",
+        "fb_video": "published",
+        "fb_video_id": "926205830481390",
+        "tt": "uploaded → DRAFT (boss publishes in-app)",
+        "tiktok_publish_id": "v_pub_file~v2-1.7714615237642586132",
+        "ig": "published (reel)",
+        "ig_media_id": "18146735527619706",
+        "ig_user": "nixspeech",
+        "ig_video": "off — set MULTIPOST_IG_LONG=1 to also post the long video to IG",
+        "ig_photo": "published",
+        "ig_photo_id": "17987240765904627",
         "dsp": "off — DSP_PACK=0 — streaming packs off"
       }
     }
