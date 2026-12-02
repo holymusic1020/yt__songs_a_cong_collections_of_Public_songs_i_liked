@@ -1,32 +1,5 @@
 [
   {
-    "date": "2026-10-25",
-    "episode": 77,
-    "mode": "publish",
-    "kind": "short",
-    "genre": "summer_rap",
-    "track": "warm asphalt static",
-    "multipost_dial": "fb,tt,ig",
-    "seconds": 1741.5,
-    "youtube": {
-      "video_id": null,
-      "short_id": "yyCIN9xiDrQ",
-      "watch": null,
-      "short": "https://youtu.be/yyCIN9xiDrQ"
-    },
-    "lanes": {
-      "fb": "published",
-      "fb_reel_id": "122121448905453777",
-      "tt": "rejected 400: {\"error\":{\"code\":\"invalid_params\",\"message\":\"The total chunk count is invalid\",\"log_id\":\"2026102522352848E592301FAAEC1CE8BF\"}}",
-      "ig": "published (reel)",
-      "ig_media_id": "17909351688560906",
-      "ig_user": "nixspeech",
-      "ig_photo": "published",
-      "ig_photo_id": "17991810954027641",
-      "dsp": "off — DSP_PACK=0 — streaming packs off"
-    }
-  },
-  {
     "date": "2026-10-26",
     "episode": 78,
     "mode": "publish",
@@ -1013,6 +986,37 @@
       "short": null
     },
     "lanes": {
+      "dsp": "off — DSP_PACK=0 — streaming packs off"
+    }
+  },
+  {
+    "date": "2026-12-02",
+    "episode": 102,
+    "mode": "publish",
+    "kind": "full",
+    "genre": "phonk_mafia",
+    "track": "damp marble parlor",
+    "multipost_dial": "fb,tt,ig",
+    "seconds": 2088.1,
+    "youtube": {
+      "video_id": "X3mFsMwSp28",
+      "short_id": "pAr6TMbzqRA",
+      "watch": "https://youtu.be/X3mFsMwSp28",
+      "short": "https://youtu.be/pAr6TMbzqRA"
+    },
+    "lanes": {
+      "fb": "published",
+      "fb_reel_id": "122129574087453777",
+      "fb_video": "published",
+      "fb_video_id": "926205830481390",
+      "tt": "uploaded → DRAFT (boss publishes in-app)",
+      "tiktok_publish_id": "v_pub_file~v2-1.7714615237642586132",
+      "ig": "published (reel)",
+      "ig_media_id": "18146735527619706",
+      "ig_user": "nixspeech",
+      "ig_video": "off — set MULTIPOST_IG_LONG=1 to also post the long video to IG",
+      "ig_photo": "published",
+      "ig_photo_id": "17987240765904627",
       "dsp": "off — DSP_PACK=0 — streaming packs off"
     }
   }
