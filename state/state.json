@@ -1,5 +1,5 @@
 {
-  "episode": 102,
+  "episode": 103,
   "history": [
     {
       "episode": 1,
@@ -1326,21 +1326,22 @@
       "publish_at": "2026-12-02T10:11:09Z",
       "short_publish_at": "2026-12-02T10:46:47Z",
       "at": "2026-12-02T08:08:23+00:00"
+    },
+    {
+      "episode": 103,
+      "kind": "short",
+      "youtube_id": "ONXcxj33TRk",
+      "video_id": null,
+      "short_id": "ONXcxj33TRk",
+      "title": "wet velvet coat — Nix Speech (official audio)",
+      "name": "wet velvet coat",
+      "genre": "velvet_fang",
+      "publish_at": "immediate",
+      "short_publish_at": "2026-12-04T20:42:16Z",
+      "at": "2026-12-04T19:06:22+00:00"
     }
   ],
   "receipts": [
-    {
-      "date": "2026-11-24",
-      "episode": 96,
-      "mode": "dry_run",
-      "kind": "full",
-      "genre": "deep_pop",
-      "track": "mothball anthem",
-      "multipost_dial": "fb,tt,ig",
-      "lanes": {
-        "dsp": "off — DSP_PACK=0 — streaming packs off"
-      }
-    },
     {
       "date": "2026-11-25",
       "episode": 96,
@@ -1568,6 +1569,27 @@
       "track": "garnet lipstick",
       "multipost_dial": "fb,tt,ig",
       "lanes": {
+        "dsp": "off — DSP_PACK=0 — streaming packs off"
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "episode": 103,
+      "mode": "publish",
+      "kind": "short",
+      "genre": "velvet_fang",
+      "track": "wet velvet coat",
+      "multipost_dial": "fb,tt,ig",
+      "lanes": {
+        "fb": "published",
+        "fb_reel_id": "122130115329453777",
+        "tt": "uploaded → DRAFT (boss publishes in-app)",
+        "tiktok_publish_id": "v_pub_file~v2-1.7715527098367002644",
+        "ig": "published (reel)",
+        "ig_media_id": "18130315013488499",
+        "ig_user": "nixspeech",
+        "ig_photo": "published",
+        "ig_photo_id": "17914741134574668",
         "dsp": "off — DSP_PACK=0 — streaming packs off"
       }
     }
