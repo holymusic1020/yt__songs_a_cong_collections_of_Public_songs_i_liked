@@ -1,31 +1,19 @@
-# 📋 receipt · EP.104 · 2026-12-05
+# 📋 receipt · EP.105 · 2026-12-05
 
 | | |
 |---|---|
-| track | **cold engine hum** (emo_rap) |
-| mode | publish · full |
-| youtube | https://youtu.be/R7Q_QVUNNDI · short: https://youtu.be/xDnuQbKtwLM |
+| track | **unlit fire escape** (templestep) |
+| mode | dry_run · short |
+| youtube | — · short: — |
 | multipost dial | `fb,tt,ig` |
-| took | 257.1 s |
-| run | https://github.com/holymusic1020/yt__songs_a_cong_collections_of_Public_songs_i_liked/actions/runs/47555402822 @ 28f5faf |
+| took | 855.2 s |
+| run | https://github.com/holymusic1020/yt__songs_a_cong_collections_of_Public_songs_i_liked/actions/runs/47572174656 @ 680a733 |
 
 ## lanes
 
 | lane | result |
 |---|---|
 | dsp | off — DSP_PACK=0 — streaming packs off |
-| fb | published |
-| fb_reel_id | 122130311031453777 |
-| fb_video | published |
-| fb_video_id | 4556433861272107 |
-| ig | published (reel) |
-| ig_media_id | 17917549896286607 |
-| ig_photo | published |
-| ig_photo_id | 18653583817002069 |
-| ig_user | nixspeech |
-| ig_video | off — set MULTIPOST_IG_LONG=1 to also post the long video to IG |
-| tiktok_publish_id | v_pub_file~v2-1.7715893136258009096 |
-| tt | uploaded → DRAFT (boss publishes in-app) |
 
 ## 🩺 lane audit
 
