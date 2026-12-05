@@ -1,5 +1,5 @@
 {
-  "episode": 103,
+  "episode": 104,
   "history": [
     {
       "episode": 1,
@@ -1339,21 +1339,22 @@
       "publish_at": "immediate",
       "short_publish_at": "2026-12-04T20:42:16Z",
       "at": "2026-12-04T19:06:22+00:00"
+    },
+    {
+      "episode": 104,
+      "kind": "full",
+      "youtube_id": "R7Q_QVUNNDI",
+      "video_id": "R7Q_QVUNNDI",
+      "short_id": "xDnuQbKtwLM",
+      "title": "cold engine hum — Nix Speech (official audio)",
+      "name": "cold engine hum",
+      "genre": "emo_rap",
+      "publish_at": "2026-12-05T22:18:40Z",
+      "short_publish_at": "2026-12-05T22:04:19Z",
+      "at": "2026-12-05T18:47:42+00:00"
     }
   ],
   "receipts": [
-    {
-      "date": "2026-11-25",
-      "episode": 97,
-      "mode": "dry_run",
-      "kind": "short",
-      "genre": "drift_phonk",
-      "track": "vapor verdict",
-      "multipost_dial": "fb,tt,ig",
-      "lanes": {
-        "dsp": "off — DSP_PACK=0 — streaming packs off"
-      }
-    },
     {
       "date": "2026-11-26",
       "episode": 97,
@@ -1578,6 +1579,30 @@
       "track": "moonburn therapy",
       "multipost_dial": "fb,tt,ig",
       "lanes": {
+        "dsp": "off — DSP_PACK=0 — streaming packs off"
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "episode": 104,
+      "mode": "publish",
+      "kind": "full",
+      "genre": "emo_rap",
+      "track": "cold engine hum",
+      "multipost_dial": "fb,tt,ig",
+      "lanes": {
+        "fb": "published",
+        "fb_reel_id": "122130311031453777",
+        "fb_video": "published",
+        "fb_video_id": "4556433861272107",
+        "tt": "uploaded → DRAFT (boss publishes in-app)",
+        "tiktok_publish_id": "v_pub_file~v2-1.7715893136258009096",
+        "ig": "published (reel)",
+        "ig_media_id": "17917549896286607",
+        "ig_user": "nixspeech",
+        "ig_video": "off — set MULTIPOST_IG_LONG=1 to also post the long video to IG",
+        "ig_photo": "published",
+        "ig_photo_id": "18653583817002069",
         "dsp": "off — DSP_PACK=0 — streaming packs off"
       }
     }
