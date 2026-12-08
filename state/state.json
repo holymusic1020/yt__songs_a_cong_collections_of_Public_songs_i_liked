@@ -1,5 +1,5 @@
 {
-  "episode": 104,
+  "episode": 105,
   "history": [
     {
       "episode": 1,
@@ -1352,33 +1352,22 @@
       "publish_at": "2026-12-05T22:18:40Z",
       "short_publish_at": "2026-12-05T22:04:19Z",
       "at": "2026-12-05T18:47:42+00:00"
+    },
+    {
+      "episode": 105,
+      "kind": "short",
+      "youtube_id": "v86cQNJo9HM",
+      "video_id": null,
+      "short_id": "v86cQNJo9HM",
+      "title": "intercom frost — Nix Speech (official audio)",
+      "name": "intercom frost",
+      "genre": "templestep",
+      "publish_at": "immediate",
+      "short_publish_at": "2026-12-08T03:19:43Z",
+      "at": "2026-12-08T00:47:24+00:00"
     }
   ],
   "receipts": [
-    {
-      "date": "2026-11-27",
-      "episode": 98,
-      "mode": "publish",
-      "kind": "full",
-      "genre": "villain_pop",
-      "track": "kerosene on silk",
-      "multipost_dial": "fb,tt,ig",
-      "lanes": {
-        "fb": "published",
-        "fb_reel_id": "122128729611453777",
-        "fb_video": "published",
-        "fb_video_id": "2257914034772674",
-        "tt": "uploaded → DRAFT (boss publishes in-app)",
-        "tiktok_publish_id": "v_pub_file~v2-1.7712938792344143892",
-        "ig": "published (reel)",
-        "ig_media_id": "18138419293807754",
-        "ig_user": "nixspeech",
-        "ig_video": "off — set MULTIPOST_IG_LONG=1 to also post the long video to IG",
-        "ig_photo": "published",
-        "ig_photo_id": "18134733778813638",
-        "dsp": "off — DSP_PACK=0 — streaming packs off"
-      }
-    },
     {
       "date": "2026-11-27",
       "episode": 99,
@@ -1594,6 +1583,27 @@
       "track": "unlit fire escape",
       "multipost_dial": "fb,tt,ig",
       "lanes": {
+        "dsp": "off — DSP_PACK=0 — streaming packs off"
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "episode": 105,
+      "mode": "publish",
+      "kind": "short",
+      "genre": "templestep",
+      "track": "intercom frost",
+      "multipost_dial": "fb,tt,ig",
+      "lanes": {
+        "fb": "published",
+        "fb_reel_id": "122130753933453777",
+        "tt": "uploaded → DRAFT (boss publishes in-app)",
+        "tiktok_publish_id": "v_pub_file~v2-1.7716728123761379329",
+        "ig": "published (reel)",
+        "ig_media_id": "18121287719333571",
+        "ig_user": "nixspeech",
+        "ig_photo": "published",
+        "ig_photo_id": "18094473710703594",
         "dsp": "off — DSP_PACK=0 — streaming packs off"
       }
     }
