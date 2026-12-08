@@ -1369,18 +1369,6 @@
   ],
   "receipts": [
     {
-      "date": "2026-11-27",
-      "episode": 99,
-      "mode": "dry_run",
-      "kind": "short",
-      "genre": "chart_pop",
-      "track": "wet highway glass",
-      "multipost_dial": "fb,tt,ig",
-      "lanes": {
-        "dsp": "off — DSP_PACK=0 — streaming packs off"
-      }
-    },
-    {
       "date": "2026-11-28",
       "episode": 99,
       "mode": "publish",
@@ -1604,6 +1592,18 @@
         "ig_user": "nixspeech",
         "ig_photo": "published",
         "ig_photo_id": "18094473710703594",
+        "dsp": "off — DSP_PACK=0 — streaming packs off"
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "episode": 106,
+      "mode": "dry_run",
+      "kind": "full",
+      "genre": "lastjuly",
+      "track": "slow attic fan",
+      "multipost_dial": "fb,tt,ig",
+      "lanes": {
         "dsp": "off — DSP_PACK=0 — streaming packs off"
       }
     }
