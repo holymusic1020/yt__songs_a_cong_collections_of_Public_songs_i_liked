@@ -1,19 +1,28 @@
-# 📋 receipt · EP.105 · 2026-12-05
+# 📋 receipt · EP.105 · 2026-12-08
 
 | | |
 |---|---|
-| track | **unlit fire escape** (templestep) |
-| mode | dry_run · short |
-| youtube | — · short: — |
+| track | **intercom frost** (templestep) |
+| mode | publish · short |
+| youtube | — · short: https://youtu.be/v86cQNJo9HM |
 | multipost dial | `fb,tt,ig` |
-| took | 855.2 s |
-| run | https://github.com/holymusic1020/yt__songs_a_cong_collections_of_Public_songs_i_liked/actions/runs/47572174656 @ 680a733 |
+| took | 4518.2 s |
+| run | https://github.com/holymusic1020/yt__songs_a_cong_collections_of_Public_songs_i_liked/actions/runs/47947050389 @ 2ebc769 |
 
 ## lanes
 
 | lane | result |
 |---|---|
 | dsp | off — DSP_PACK=0 — streaming packs off |
+| fb | published |
+| fb_reel_id | 122130753933453777 |
+| ig | published (reel) |
+| ig_media_id | 18121287719333571 |
+| ig_photo | published |
+| ig_photo_id | 18094473710703594 |
+| ig_user | nixspeech |
+| tiktok_publish_id | v_pub_file~v2-1.7716728123761379329 |
+| tt | uploaded → DRAFT (boss publishes in-app) |
 
 ## 🩺 lane audit
 
