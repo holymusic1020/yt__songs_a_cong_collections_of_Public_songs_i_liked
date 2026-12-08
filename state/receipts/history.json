@@ -1,24 +1,5 @@
 [
   {
-    "date": "2026-10-31",
-    "episode": 84,
-    "mode": "dry_run",
-    "kind": "full",
-    "genre": "brazilian_phonk",
-    "track": "farol na garoa",
-    "multipost_dial": "fb,tt,ig",
-    "seconds": 1012.0,
-    "youtube": {
-      "video_id": null,
-      "short_id": null,
-      "watch": null,
-      "short": null
-    },
-    "lanes": {
-      "dsp": "off — DSP_PACK=0 — streaming packs off"
-    }
-  },
-  {
     "date": "2026-11-13",
     "episode": 84,
     "mode": "publish",
@@ -986,6 +967,25 @@
       "ig_user": "nixspeech",
       "ig_photo": "published",
       "ig_photo_id": "18094473710703594",
+      "dsp": "off — DSP_PACK=0 — streaming packs off"
+    }
+  },
+  {
+    "date": "2026-12-08",
+    "episode": 106,
+    "mode": "dry_run",
+    "kind": "full",
+    "genre": "lastjuly",
+    "track": "slow attic fan",
+    "multipost_dial": "fb,tt,ig",
+    "seconds": 204.8,
+    "youtube": {
+      "video_id": null,
+      "short_id": null,
+      "watch": null,
+      "short": null
+    },
+    "lanes": {
       "dsp": "off — DSP_PACK=0 — streaming packs off"
     }
   }
