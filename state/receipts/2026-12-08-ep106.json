@@ -1,28 +1,40 @@
 {
   "schema": 1,
-  "at": "2026-12-08T03:19:02Z",
+  "at": "2026-12-08T21:58:53Z",
   "date": "2026-12-08",
   "episode": 106,
-  "mode": "dry_run",
+  "mode": "publish",
   "kind": "full",
   "genre": "lastjuly",
-  "track": "slow attic fan",
+  "track": "wet balcony tiles",
   "bpm": 90,
   "key": "***",
   "youtube": {
-    "video_id": null,
-    "short_id": null,
-    "watch": null,
-    "short": null
+    "video_id": "JHetqEbQMHA",
+    "short_id": "-NZjkzT_6mM",
+    "watch": "https://youtu.be/JHetqEbQMHA",
+    "short": "https://youtu.be/-NZjkzT_6mM"
   },
   "multipost_dial": "fb,tt,ig",
   "lanes": {
+    "fb": "published",
+    "fb_reel_id": "122130937329453777",
+    "fb_video": "published",
+    "fb_video_id": "1140709485538922",
+    "tt": "uploaded → DRAFT (boss publishes in-app)",
+    "tiktok_publish_id": "v_pub_file~v2-1.7717054933832599573",
+    "ig": "published (reel)",
+    "ig_media_id": "18140356969649499",
+    "ig_user": "nixspeech",
+    "ig_video": "off — set MULTIPOST_IG_LONG=1 to also post the long video to IG",
+    "ig_photo": "published",
+    "ig_photo_id": "18000846750028886",
     "dsp": "off — DSP_PACK=0 — streaming packs off"
   },
-  "seconds": 204.8,
-  "run_id": "47977246856",
-  "run_url": "https://github.com/holymusic1020/yt__songs_a_cong_collections_of_Public_songs_i_liked/actions/runs/47977246856",
-  "sha": "4c33fd5",
+  "seconds": 377.3,
+  "run_id": "48169932352",
+  "run_url": "https://github.com/holymusic1020/yt__songs_a_cong_collections_of_Public_songs_i_liked/actions/runs/48169932352",
+  "sha": "5507d0c",
   "errors": [],
   "music_lane": "ace-kaggle",
   "dsp": {
@@ -41,7 +53,7 @@
   "require_vocals": "1",
   "lane_audit": {
     "schema": 1,
-    "at": "2026-12-08T03:18:59Z",
+    "at": "2026-12-08T21:58:53Z",
     "net_probes": true,
     "dials": {
       "MULTIPOST": "fb,tt,ig",
@@ -85,7 +97,12 @@
       "GEMINI_API_KEY": "***",
       "HF_TOKEN": "***"
     },
-    "ig_account_cache": null,
+    "ig_account_cache": {
+      "id": "17841421462783079",
+      "username": "nixspeech",
+      "page_id": "1294240837106632",
+      "found_at": "2026-12-08T21:57:15Z"
+    },
     "authoritative": true,
     "checkpoint_evidence": "",
     "verdicts": [
