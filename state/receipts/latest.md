@@ -1,31 +1,19 @@
-# 📋 receipt · EP.106 · 2026-12-08
+# 📋 receipt · EP.107 · 2026-12-09
 
 | | |
 |---|---|
-| track | **wet balcony tiles** (lastjuly) |
-| mode | publish · full |
-| youtube | https://youtu.be/JHetqEbQMHA · short: https://youtu.be/-NZjkzT_6mM |
+| track | **soot halo** (ashrise) |
+| mode | dry_run · short |
+| youtube | — · short: — |
 | multipost dial | `fb,tt,ig` |
-| took | 377.3 s |
-| run | https://github.com/holymusic1020/yt__songs_a_cong_collections_of_Public_songs_i_liked/actions/runs/48169932352 @ 5507d0c |
+| took | 860.9 s |
+| run | https://github.com/holymusic1020/yt__songs_a_cong_collections_of_Public_songs_i_liked/actions/runs/48195699859 @ 99c87ea |
 
 ## lanes
 
 | lane | result |
 |---|---|
 | dsp | off — DSP_PACK=0 — streaming packs off |
-| fb | published |
-| fb_reel_id | 122130937329453777 |
-| fb_video | published |
-| fb_video_id | 1140709485538922 |
-| ig | published (reel) |
-| ig_media_id | 18140356969649499 |
-| ig_photo | published |
-| ig_photo_id | 18000846750028886 |
-| ig_user | nixspeech |
-| ig_video | off — set MULTIPOST_IG_LONG=1 to also post the long video to IG |
-| tiktok_publish_id | v_pub_file~v2-1.7717054933832599573 |
-| tt | uploaded → DRAFT (boss publishes in-app) |
 
 ## 🩺 lane audit
 
