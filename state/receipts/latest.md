@@ -1,28 +1,19 @@
-# 📋 receipt · EP.107 · 2026-12-10
+# 📋 receipt · EP.108 · 2026-12-10
 
 | | |
 |---|---|
-| track | **sodium hallway** (ashrise) |
-| mode | publish · short |
-| youtube | — · short: https://youtu.be/xCfeMIPG8zM |
+| track | **garoa nas antenas** (brazilian_phonk) |
+| mode | dry_run · full |
+| youtube | — · short: — |
 | multipost dial | `fb,tt,ig` |
-| took | 1576.0 s |
-| run | https://github.com/holymusic1020/yt__songs_a_cong_collections_of_Public_songs_i_liked/actions/runs/48442366078 @ d05dd89 |
+| took | 205.3 s |
+| run | https://github.com/holymusic1020/yt__songs_a_cong_collections_of_Public_songs_i_liked/actions/runs/48474213254 @ b4916fc |
 
 ## lanes
 
 | lane | result |
 |---|---|
 | dsp | off — DSP_PACK=0 — streaming packs off |
-| fb | published |
-| fb_reel_id | 122131139391453777 |
-| ig | published (reel) |
-| ig_media_id | 18294344971290345 |
-| ig_photo | published |
-| ig_photo_id | 18131789887810072 |
-| ig_user | nixspeech |
-| tiktok_publish_id | v_pub_file~v2-1.7717473069417187380 |
-| tt | uploaded → DRAFT (boss publishes in-app) |
 
 ## 🩺 lane audit
 
