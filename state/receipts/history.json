@@ -1,37 +1,6 @@
 [
   {
     "date": "2026-11-15",
-    "episode": 86,
-    "mode": "publish",
-    "kind": "full",
-    "genre": "indie_waves",
-    "track": "wetsuit heart",
-    "multipost_dial": "fb,tt,ig",
-    "seconds": 988.1,
-    "youtube": {
-      "video_id": "dFiPwCIe4Fg",
-      "short_id": "mZkoE9nNBW4",
-      "watch": "https://youtu.be/dFiPwCIe4Fg",
-      "short": "https://youtu.be/mZkoE9nNBW4"
-    },
-    "lanes": {
-      "fb": "published",
-      "fb_reel_id": "122126373411453777",
-      "fb_video": "published",
-      "fb_video_id": "29282562661374345",
-      "tt": "uploaded → DRAFT (boss publishes in-app)",
-      "tiktok_publish_id": "v_pub_file~v2-1.7708446787174189063",
-      "ig": "published (reel)",
-      "ig_media_id": "18198258295394977",
-      "ig_user": "nixspeech",
-      "ig_video": "off — set MULTIPOST_IG_LONG=1 to also post the long video to IG",
-      "ig_photo": "published",
-      "ig_photo_id": "18122151845069325",
-      "dsp": "off — DSP_PACK=0 — streaming packs off"
-    }
-  },
-  {
-    "date": "2026-11-15",
     "episode": 87,
     "mode": "dry_run",
     "kind": "short",
@@ -998,6 +967,25 @@
       "ig_video": "off — set MULTIPOST_IG_LONG=1 to also post the long video to IG",
       "ig_photo": "published",
       "ig_photo_id": "18042829148894101",
+      "dsp": "off — DSP_PACK=0 — streaming packs off"
+    }
+  },
+  {
+    "date": "2026-12-11",
+    "episode": 109,
+    "mode": "dry_run",
+    "kind": "short",
+    "genre": "saint_of_leaving",
+    "track": "wet wool doorway",
+    "multipost_dial": "fb,tt,ig",
+    "seconds": 941.5,
+    "youtube": {
+      "video_id": null,
+      "short_id": null,
+      "watch": null,
+      "short": null
+    },
+    "lanes": {
       "dsp": "off — DSP_PACK=0 — streaming packs off"
     }
   }
