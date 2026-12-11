@@ -1,24 +1,5 @@
 [
   {
-    "date": "2026-11-14",
-    "episode": 86,
-    "mode": "dry_run",
-    "kind": "full",
-    "genre": "indie_waves",
-    "track": "porcelain at four",
-    "multipost_dial": "fb,tt,ig",
-    "seconds": 989.0,
-    "youtube": {
-      "video_id": null,
-      "short_id": null,
-      "watch": null,
-      "short": null
-    },
-    "lanes": {
-      "dsp": "off — DSP_PACK=0 — streaming packs off"
-    }
-  },
-  {
     "date": "2026-11-15",
     "episode": 86,
     "mode": "publish",
@@ -986,6 +967,37 @@
       "short": null
     },
     "lanes": {
+      "dsp": "off — DSP_PACK=0 — streaming packs off"
+    }
+  },
+  {
+    "date": "2026-12-11",
+    "episode": 108,
+    "mode": "publish",
+    "kind": "full",
+    "genre": "brazilian_phonk",
+    "track": "farol na garoa",
+    "multipost_dial": "fb,tt,ig",
+    "seconds": 387.3,
+    "youtube": {
+      "video_id": "tNxZeNrV144",
+      "short_id": "35S6gTUl8Vc",
+      "watch": "https://youtu.be/tNxZeNrV144",
+      "short": "https://youtu.be/35S6gTUl8Vc"
+    },
+    "lanes": {
+      "fb": "published",
+      "fb_reel_id": "122131370997453777",
+      "fb_video": "published",
+      "fb_video_id": "1927090658662593",
+      "tt": "uploaded → DRAFT (boss publishes in-app)",
+      "tiktok_publish_id": "v_pub_file~v2-1.7717880396024760372",
+      "ig": "published (reel)",
+      "ig_media_id": "18108908441536188",
+      "ig_user": "nixspeech",
+      "ig_video": "off — set MULTIPOST_IG_LONG=1 to also post the long video to IG",
+      "ig_photo": "published",
+      "ig_photo_id": "18042829148894101",
       "dsp": "off — DSP_PACK=0 — streaming packs off"
     }
   }

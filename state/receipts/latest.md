@@ -1,19 +1,31 @@
-# 📋 receipt · EP.108 · 2026-12-10
+# 📋 receipt · EP.108 · 2026-12-11
 
 | | |
 |---|---|
-| track | **garoa nas antenas** (brazilian_phonk) |
-| mode | dry_run · full |
-| youtube | — · short: — |
+| track | **farol na garoa** (brazilian_phonk) |
+| mode | publish · full |
+| youtube | https://youtu.be/tNxZeNrV144 · short: https://youtu.be/35S6gTUl8Vc |
 | multipost dial | `fb,tt,ig` |
-| took | 205.3 s |
-| run | https://github.com/holymusic1020/yt__songs_a_cong_collections_of_Public_songs_i_liked/actions/runs/48474213254 @ b4916fc |
+| took | 387.3 s |
+| run | https://github.com/holymusic1020/yt__songs_a_cong_collections_of_Public_songs_i_liked/actions/runs/48704208386 @ 9e48536 |
 
 ## lanes
 
 | lane | result |
 |---|---|
 | dsp | off — DSP_PACK=0 — streaming packs off |
+| fb | published |
+| fb_reel_id | 122131370997453777 |
+| fb_video | published |
+| fb_video_id | 1927090658662593 |
+| ig | published (reel) |
+| ig_media_id | 18108908441536188 |
+| ig_photo | published |
+| ig_photo_id | 18042829148894101 |
+| ig_user | nixspeech |
+| ig_video | off — set MULTIPOST_IG_LONG=1 to also post the long video to IG |
+| tiktok_publish_id | v_pub_file~v2-1.7717880396024760372 |
+| tt | uploaded → DRAFT (boss publishes in-app) |
 
 ## 🩺 lane audit
 
