@@ -1,5 +1,5 @@
 {
-  "episode": 107,
+  "episode": 108,
   "history": [
     {
       "episode": 1,
@@ -1391,21 +1391,22 @@
       "publish_at": "immediate",
       "short_publish_at": "2026-12-10T02:59:42Z",
       "at": "2026-12-10T00:58:18+00:00"
+    },
+    {
+      "episode": 108,
+      "kind": "full",
+      "youtube_id": "tNxZeNrV144",
+      "video_id": "tNxZeNrV144",
+      "short_id": "35S6gTUl8Vc",
+      "title": "farol na garoa — Nix Speech (official audio)",
+      "name": "farol na garoa",
+      "genre": "brazilian_phonk",
+      "publish_at": "2026-12-11T07:31:27Z",
+      "short_publish_at": "2026-12-11T05:07:13Z",
+      "at": "2026-12-11T03:19:30+00:00"
     }
   ],
   "receipts": [
-    {
-      "date": "2026-11-29",
-      "episode": 101,
-      "mode": "dry_run",
-      "kind": "short",
-      "genre": "summer_rap",
-      "track": "humid dashboard",
-      "multipost_dial": "fb,tt,ig",
-      "lanes": {
-        "dsp": "off — DSP_PACK=0 — streaming packs off"
-      }
-    },
     {
       "date": "2026-11-30",
       "episode": 101,
@@ -1631,6 +1632,30 @@
       "track": "garoa nas antenas",
       "multipost_dial": "fb,tt,ig",
       "lanes": {
+        "dsp": "off — DSP_PACK=0 — streaming packs off"
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "episode": 108,
+      "mode": "publish",
+      "kind": "full",
+      "genre": "brazilian_phonk",
+      "track": "farol na garoa",
+      "multipost_dial": "fb,tt,ig",
+      "lanes": {
+        "fb": "published",
+        "fb_reel_id": "122131370997453777",
+        "fb_video": "published",
+        "fb_video_id": "1927090658662593",
+        "tt": "uploaded → DRAFT (boss publishes in-app)",
+        "tiktok_publish_id": "v_pub_file~v2-1.7717880396024760372",
+        "ig": "published (reel)",
+        "ig_media_id": "18108908441536188",
+        "ig_user": "nixspeech",
+        "ig_video": "off — set MULTIPOST_IG_LONG=1 to also post the long video to IG",
+        "ig_photo": "published",
+        "ig_photo_id": "18042829148894101",
         "dsp": "off — DSP_PACK=0 — streaming packs off"
       }
     }
