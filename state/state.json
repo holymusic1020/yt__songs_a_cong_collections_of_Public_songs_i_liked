@@ -1,5 +1,5 @@
 {
-  "episode": 108,
+  "episode": 109,
   "history": [
     {
       "episode": 1,
@@ -1404,21 +1404,22 @@
       "publish_at": "2026-12-11T07:31:27Z",
       "short_publish_at": "2026-12-11T05:07:13Z",
       "at": "2026-12-11T03:19:30+00:00"
+    },
+    {
+      "episode": 109,
+      "kind": "short",
+      "youtube_id": "ZEzqS5sbbqE",
+      "video_id": null,
+      "short_id": "ZEzqS5sbbqE",
+      "title": "taillights in sleet — Nix Speech (official audio)",
+      "name": "taillights in sleet",
+      "genre": "saint_of_leaving",
+      "publish_at": "immediate",
+      "short_publish_at": "2026-12-12T06:39:13Z",
+      "at": "2026-12-12T03:25:41+00:00"
     }
   ],
   "receipts": [
-    {
-      "date": "2026-12-01",
-      "episode": 102,
-      "mode": "dry_run",
-      "kind": "full",
-      "genre": "phonk_mafia",
-      "track": "cold brass parlor",
-      "multipost_dial": "fb,tt,ig",
-      "lanes": {
-        "dsp": "off — DSP_PACK=0 — streaming packs off"
-      }
-    },
     {
       "date": "2026-12-02",
       "episode": 102,
@@ -1647,6 +1648,27 @@
       "track": "wet wool doorway",
       "multipost_dial": "fb,tt,ig",
       "lanes": {
+        "dsp": "off — DSP_PACK=0 — streaming packs off"
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "episode": 109,
+      "mode": "publish",
+      "kind": "short",
+      "genre": "saint_of_leaving",
+      "track": "taillights in sleet",
+      "multipost_dial": "fb,tt,ig",
+      "lanes": {
+        "fb": "published",
+        "fb_reel_id": "122131587897453777",
+        "tt": "uploaded → DRAFT (boss publishes in-app)",
+        "tiktok_publish_id": "v_pub_file~v2-1.7718253222455986197",
+        "ig": "published (reel)",
+        "ig_media_id": "18389670463224018",
+        "ig_user": "nixspeech",
+        "ig_photo": "published",
+        "ig_photo_id": "18450812191131631",
         "dsp": "off — DSP_PACK=0 — streaming packs off"
       }
     }
