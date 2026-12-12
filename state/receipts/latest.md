@@ -1,19 +1,28 @@
-# 📋 receipt · EP.109 · 2026-12-11
+# 📋 receipt · EP.109 · 2026-12-12
 
 | | |
 |---|---|
-| track | **wet wool doorway** (saint_of_leaving) |
-| mode | dry_run · short |
-| youtube | — · short: — |
+| track | **taillights in sleet** (saint_of_leaving) |
+| mode | publish · short |
+| youtube | — · short: https://youtu.be/ZEzqS5sbbqE |
 | multipost dial | `fb,tt,ig` |
-| took | 941.5 s |
-| run | https://github.com/holymusic1020/yt__songs_a_cong_collections_of_Public_songs_i_liked/actions/runs/48731576764 @ a3bab99 |
+| took | 984.0 s |
+| run | https://github.com/holymusic1020/yt__songs_a_cong_collections_of_Public_songs_i_liked/actions/runs/48923477923 @ 523155c |
 
 ## lanes
 
 | lane | result |
 |---|---|
 | dsp | off — DSP_PACK=0 — streaming packs off |
+| fb | published |
+| fb_reel_id | 122131587897453777 |
+| ig | published (reel) |
+| ig_media_id | 18389670463224018 |
+| ig_photo | published |
+| ig_photo_id | 18450812191131631 |
+| ig_user | nixspeech |
+| tiktok_publish_id | v_pub_file~v2-1.7718253222455986197 |
+| tt | uploaded → DRAFT (boss publishes in-app) |
 
 ## 🩺 lane audit
 
