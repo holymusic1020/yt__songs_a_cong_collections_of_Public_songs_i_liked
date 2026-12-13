@@ -1,5 +1,5 @@
 {
-  "episode": 109,
+  "episode": 110,
   "history": [
     {
       "episode": 1,
@@ -1417,21 +1417,22 @@
       "publish_at": "immediate",
       "short_publish_at": "2026-12-12T06:39:13Z",
       "at": "2026-12-12T03:25:41+00:00"
+    },
+    {
+      "episode": 110,
+      "kind": "full",
+      "youtube_id": "83QovVTCrDk",
+      "video_id": "83QovVTCrDk",
+      "short_id": "5Ycnx5kG-v8",
+      "title": "porch light drizzle — Nix Speech (official audio)",
+      "name": "porch light drizzle",
+      "genre": "indie_waves",
+      "publish_at": "2026-12-13T06:36:01Z",
+      "short_publish_at": "2026-12-13T04:16:47Z",
+      "at": "2026-12-13T02:17:24+00:00"
     }
   ],
   "receipts": [
-    {
-      "date": "2026-12-02",
-      "episode": 103,
-      "mode": "dry_run",
-      "kind": "short",
-      "genre": "velvet_fang",
-      "track": "garnet lipstick",
-      "multipost_dial": "fb,tt,ig",
-      "lanes": {
-        "dsp": "off — DSP_PACK=0 — streaming packs off"
-      }
-    },
     {
       "date": "2026-12-04",
       "episode": 103,
@@ -1657,6 +1658,30 @@
       "track": "parked car static",
       "multipost_dial": "fb,tt,ig",
       "lanes": {
+        "dsp": "off — DSP_PACK=0 — streaming packs off"
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "episode": 110,
+      "mode": "publish",
+      "kind": "full",
+      "genre": "indie_waves",
+      "track": "porch light drizzle",
+      "multipost_dial": "fb,tt,ig",
+      "lanes": {
+        "fb": "published",
+        "fb_reel_id": "122131783149453777",
+        "fb_video": "published",
+        "fb_video_id": "29475875068728281",
+        "tt": "uploaded → DRAFT (boss publishes in-app)",
+        "tiktok_publish_id": "v_pub_file~v2-1.7718606740249479220",
+        "ig": "published (reel)",
+        "ig_media_id": "18032363072698897",
+        "ig_user": "nixspeech",
+        "ig_video": "off — set MULTIPOST_IG_LONG=1 to also post the long video to IG",
+        "ig_photo": "published",
+        "ig_photo_id": "18119965607011237",
         "dsp": "off — DSP_PACK=0 — streaming packs off"
       }
     }
