@@ -1,24 +1,5 @@
 [
   {
-    "date": "2026-11-16",
-    "episode": 88,
-    "mode": "dry_run",
-    "kind": "full",
-    "genre": "god_in_the_bass",
-    "track": "basement copper breath",
-    "multipost_dial": "fb,tt,ig",
-    "seconds": 169.7,
-    "youtube": {
-      "video_id": null,
-      "short_id": null,
-      "watch": null,
-      "short": null
-    },
-    "lanes": {
-      "dsp": "off — DSP_PACK=0 — streaming packs off"
-    }
-  },
-  {
     "date": "2026-11-17",
     "episode": 88,
     "mode": "publish",
@@ -986,6 +967,37 @@
       "short": null
     },
     "lanes": {
+      "dsp": "off — DSP_PACK=0 — streaming packs off"
+    }
+  },
+  {
+    "date": "2026-12-13",
+    "episode": 110,
+    "mode": "publish",
+    "kind": "full",
+    "genre": "indie_waves",
+    "track": "porch light drizzle",
+    "multipost_dial": "fb,tt,ig",
+    "seconds": 1387.6,
+    "youtube": {
+      "video_id": "83QovVTCrDk",
+      "short_id": "5Ycnx5kG-v8",
+      "watch": "https://youtu.be/83QovVTCrDk",
+      "short": "https://youtu.be/5Ycnx5kG-v8"
+    },
+    "lanes": {
+      "fb": "published",
+      "fb_reel_id": "122131783149453777",
+      "fb_video": "published",
+      "fb_video_id": "29475875068728281",
+      "tt": "uploaded → DRAFT (boss publishes in-app)",
+      "tiktok_publish_id": "v_pub_file~v2-1.7718606740249479220",
+      "ig": "published (reel)",
+      "ig_media_id": "18032363072698897",
+      "ig_user": "nixspeech",
+      "ig_video": "off — set MULTIPOST_IG_LONG=1 to also post the long video to IG",
+      "ig_photo": "published",
+      "ig_photo_id": "18119965607011237",
       "dsp": "off — DSP_PACK=0 — streaming packs off"
     }
   }
