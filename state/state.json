@@ -1448,30 +1448,6 @@
   "receipts": [
     {
       "date": "2026-12-05",
-      "episode": 104,
-      "mode": "publish",
-      "kind": "full",
-      "genre": "emo_rap",
-      "track": "cold engine hum",
-      "multipost_dial": "fb,tt,ig",
-      "lanes": {
-        "fb": "published",
-        "fb_reel_id": "122130311031453777",
-        "fb_video": "published",
-        "fb_video_id": "4556433861272107",
-        "tt": "uploaded → DRAFT (boss publishes in-app)",
-        "tiktok_publish_id": "v_pub_file~v2-1.7715893136258009096",
-        "ig": "published (reel)",
-        "ig_media_id": "17917549896286607",
-        "ig_user": "nixspeech",
-        "ig_video": "off — set MULTIPOST_IG_LONG=1 to also post the long video to IG",
-        "ig_photo": "published",
-        "ig_photo_id": "18653583817002069",
-        "dsp": "off — DSP_PACK=0 — streaming packs off"
-      }
-    },
-    {
-      "date": "2026-12-05",
       "episode": 105,
       "mode": "dry_run",
       "kind": "short",
@@ -1695,6 +1671,18 @@
         "ig_user": "nixspeech",
         "ig_photo": "published",
         "ig_photo_id": "18082218107435192",
+        "dsp": "off — DSP_PACK=0 — streaming packs off"
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "episode": 112,
+      "mode": "dry_run",
+      "kind": "full",
+      "genre": "god_in_the_bass",
+      "track": "fogged attic pane",
+      "multipost_dial": "fb,tt,ig",
+      "lanes": {
         "dsp": "off — DSP_PACK=0 — streaming packs off"
       }
     }
