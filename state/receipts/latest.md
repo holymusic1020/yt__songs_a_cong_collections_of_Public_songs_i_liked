@@ -1,28 +1,19 @@
-# 📋 receipt · EP.111 · 2026-12-14
+# 📋 receipt · EP.112 · 2026-12-14
 
 | | |
 |---|---|
-| track | **radiator at four** (lambs_teeth) |
-| mode | publish · short |
-| youtube | — · short: https://youtu.be/oL-PCMiJ73o |
+| track | **fogged attic pane** (god_in_the_bass) |
+| mode | dry_run · full |
+| youtube | — · short: — |
 | multipost dial | `fb,tt,ig` |
-| took | 5113.6 s |
-| run | https://github.com/holymusic1020/yt__songs_a_cong_collections_of_Public_songs_i_liked/actions/runs/49193411894 @ a640586 |
+| took | 11208.6 s |
+| run | https://github.com/holymusic1020/yt__songs_a_cong_collections_of_Public_songs_i_liked/actions/runs/49214054094 @ 30c0a94 |
 
 ## lanes
 
 | lane | result |
 |---|---|
 | dsp | off — DSP_PACK=0 — streaming packs off |
-| fb | published |
-| fb_reel_id | 122131990365453777 |
-| ig | published (reel) |
-| ig_media_id | 17935928703167545 |
-| ig_photo | published |
-| ig_photo_id | 18082218107435192 |
-| ig_user | nixspeech |
-| tiktok_publish_id | v_pub_file~v2-1.7718990417844504582 |
-| tt | uploaded → DRAFT (boss publishes in-app) |
 
 ## 🩺 lane audit
 
