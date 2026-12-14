@@ -1,5 +1,5 @@
 {
-  "episode": 110,
+  "episode": 111,
   "history": [
     {
       "episode": 1,
@@ -1430,21 +1430,22 @@
       "publish_at": "2026-12-13T06:36:01Z",
       "short_publish_at": "2026-12-13T04:16:47Z",
       "at": "2026-12-13T02:17:24+00:00"
+    },
+    {
+      "episode": 111,
+      "kind": "short",
+      "youtube_id": "oL-PCMiJ73o",
+      "video_id": null,
+      "short_id": "oL-PCMiJ73o",
+      "title": "radiator at four — Nix Speech (official audio)",
+      "name": "radiator at four",
+      "genre": "lambs_teeth",
+      "publish_at": "immediate",
+      "short_publish_at": "2026-12-14T05:39:16Z",
+      "at": "2026-12-14T03:06:24+00:00"
     }
   ],
   "receipts": [
-    {
-      "date": "2026-12-04",
-      "episode": 104,
-      "mode": "dry_run",
-      "kind": "full",
-      "genre": "emo_rap",
-      "track": "moonburn therapy",
-      "multipost_dial": "fb,tt,ig",
-      "lanes": {
-        "dsp": "off — DSP_PACK=0 — streaming packs off"
-      }
-    },
     {
       "date": "2026-12-05",
       "episode": 104,
@@ -1673,6 +1674,27 @@
       "track": "asphalt terrace",
       "multipost_dial": "fb,tt,ig",
       "lanes": {
+        "dsp": "off — DSP_PACK=0 — streaming packs off"
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "episode": 111,
+      "mode": "publish",
+      "kind": "short",
+      "genre": "lambs_teeth",
+      "track": "radiator at four",
+      "multipost_dial": "fb,tt,ig",
+      "lanes": {
+        "fb": "published",
+        "fb_reel_id": "122131990365453777",
+        "tt": "uploaded → DRAFT (boss publishes in-app)",
+        "tiktok_publish_id": "v_pub_file~v2-1.7718990417844504582",
+        "ig": "published (reel)",
+        "ig_media_id": "17935928703167545",
+        "ig_user": "nixspeech",
+        "ig_photo": "published",
+        "ig_photo_id": "18082218107435192",
         "dsp": "off — DSP_PACK=0 — streaming packs off"
       }
     }
