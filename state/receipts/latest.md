@@ -1,19 +1,31 @@
-# 📋 receipt · EP.112 · 2026-12-14
+# 📋 receipt · EP.112 · 2026-12-15
 
 | | |
 |---|---|
-| track | **fogged attic pane** (god_in_the_bass) |
-| mode | dry_run · full |
-| youtube | — · short: — |
+| track | **basement mercury** (god_in_the_bass) |
+| mode | publish · full |
+| youtube | https://youtu.be/dAwJjT4W1Bg · short: https://youtu.be/qOqJS4b4a9I |
 | multipost dial | `fb,tt,ig` |
-| took | 11208.6 s |
-| run | https://github.com/holymusic1020/yt__songs_a_cong_collections_of_Public_songs_i_liked/actions/runs/49214054094 @ 30c0a94 |
+| took | 1623.8 s |
+| run | https://github.com/holymusic1020/yt__songs_a_cong_collections_of_Public_songs_i_liked/actions/runs/49488586300 @ 9fb4a32 |
 
 ## lanes
 
 | lane | result |
 |---|---|
 | dsp | off — DSP_PACK=0 — streaming packs off |
+| fb | published |
+| fb_reel_id | 122132204067453777 |
+| fb_video | published |
+| fb_video_id | 1710901337495193 |
+| ig | published (reel) |
+| ig_media_id | 18124007905772514 |
+| ig_photo | published |
+| ig_photo_id | 18143466031650882 |
+| ig_user | nixspeech |
+| ig_video | off — set MULTIPOST_IG_LONG=1 to also post the long video to IG |
+| tiktok_publish_id | v_pub_file~v2-1.7719433436368439348 |
+| tt | uploaded → DRAFT (boss publishes in-app) |
 
 ## 🩺 lane audit
 
