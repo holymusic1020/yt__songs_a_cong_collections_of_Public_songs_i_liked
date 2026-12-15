@@ -1,37 +1,6 @@
 [
   {
     "date": "2026-11-19",
-    "episode": 90,
-    "mode": "publish",
-    "kind": "full",
-    "genre": "disco_house",
-    "track": "parquet gospel",
-    "multipost_dial": "fb,tt,ig",
-    "seconds": 1146.1,
-    "youtube": {
-      "video_id": "N_94OTdbfC0",
-      "short_id": "uGVRgQq3ar0",
-      "watch": "https://youtu.be/N_94OTdbfC0",
-      "short": "https://youtu.be/uGVRgQq3ar0"
-    },
-    "lanes": {
-      "fb": "published",
-      "fb_reel_id": "122127225087453777",
-      "fb_video": "published",
-      "fb_video_id": "1663478788501851",
-      "tt": "uploaded → DRAFT (boss publishes in-app)",
-      "tiktok_publish_id": "v_pub_file~v2-1.7709962906691274773",
-      "ig": "published (reel)",
-      "ig_media_id": "18418798105085929",
-      "ig_user": "nixspeech",
-      "ig_video": "off — set MULTIPOST_IG_LONG=1 to also post the long video to IG",
-      "ig_photo": "published",
-      "ig_photo_id": "18008915396838299",
-      "dsp": "off — DSP_PACK=0 — streaming packs off"
-    }
-  },
-  {
-    "date": "2026-11-19",
     "episode": 91,
     "mode": "dry_run",
     "kind": "short",
@@ -998,6 +967,25 @@
       "ig_video": "off — set MULTIPOST_IG_LONG=1 to also post the long video to IG",
       "ig_photo": "published",
       "ig_photo_id": "18143466031650882",
+      "dsp": "off — DSP_PACK=0 — streaming packs off"
+    }
+  },
+  {
+    "date": "2026-12-15",
+    "episode": 113,
+    "mode": "dry_run",
+    "kind": "short",
+    "genre": "anime_titan",
+    "track": "zinc roof squall",
+    "multipost_dial": "fb,tt,ig",
+    "seconds": 288.8,
+    "youtube": {
+      "video_id": null,
+      "short_id": null,
+      "watch": null,
+      "short": null
+    },
+    "lanes": {
       "dsp": "off — DSP_PACK=0 — streaming packs off"
     }
   }
