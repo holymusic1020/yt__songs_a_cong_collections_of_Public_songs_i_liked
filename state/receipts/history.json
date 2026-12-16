@@ -1,24 +1,5 @@
 [
   {
-    "date": "2026-11-19",
-    "episode": 91,
-    "mode": "dry_run",
-    "kind": "short",
-    "genre": "skyline_anthem",
-    "track": "terrace rain signal",
-    "multipost_dial": "fb,tt,ig",
-    "seconds": 1192.0,
-    "youtube": {
-      "video_id": null,
-      "short_id": null,
-      "watch": null,
-      "short": null
-    },
-    "lanes": {
-      "dsp": "off — DSP_PACK=0 — streaming packs off"
-    }
-  },
-  {
     "date": "2026-11-20",
     "episode": 91,
     "mode": "publish",
@@ -986,6 +967,34 @@
       "short": null
     },
     "lanes": {
+      "dsp": "off — DSP_PACK=0 — streaming packs off"
+    }
+  },
+  {
+    "date": "2026-12-16",
+    "episode": 113,
+    "mode": "publish",
+    "kind": "short",
+    "genre": "anime_titan",
+    "track": "flooded iron hall",
+    "multipost_dial": "fb,tt,ig",
+    "seconds": 333.5,
+    "youtube": {
+      "video_id": null,
+      "short_id": "eTYeaMv5g6E",
+      "watch": null,
+      "short": "https://youtu.be/eTYeaMv5g6E"
+    },
+    "lanes": {
+      "fb": "published",
+      "fb_reel_id": "122132343399453777",
+      "tt": "uploaded → DRAFT (boss publishes in-app)",
+      "tiktok_publish_id": "v_pub_file~v2-1.7719758586036914177",
+      "ig": "published (reel)",
+      "ig_media_id": "18003404571013320",
+      "ig_user": "nixspeech",
+      "ig_photo": "published",
+      "ig_photo_id": "18351294265254651",
       "dsp": "off — DSP_PACK=0 — streaming packs off"
     }
   }
