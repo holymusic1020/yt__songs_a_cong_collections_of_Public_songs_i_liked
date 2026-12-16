@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| track | **wet marble terrace** (disco_house) |
+| track | **torsion boogie** (disco_house) |
 | mode | dry_run · full |
 | youtube | — · short: — |
 | multipost dial | `fb,tt,ig` |
-| took | 1072.1 s |
-| run | https://github.com/holymusic1020/yt__songs_a_cong_collections_of_Public_songs_i_liked/actions/runs/49738204082 @ 00c48df |
+| took | 974.4 s |
+| run | https://github.com/holymusic1020/yt__songs_a_cong_collections_of_Public_songs_i_liked/actions/runs/49889451134 @ a47880b |
 
 ## lanes
 
