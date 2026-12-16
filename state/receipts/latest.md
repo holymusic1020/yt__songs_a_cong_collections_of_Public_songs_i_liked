@@ -1,28 +1,19 @@
-# 📋 receipt · EP.113 · 2026-12-16
+# 📋 receipt · EP.114 · 2026-12-16
 
 | | |
 |---|---|
-| track | **flooded iron hall** (anime_titan) |
-| mode | publish · short |
-| youtube | — · short: https://youtu.be/eTYeaMv5g6E |
+| track | **wet marble terrace** (disco_house) |
+| mode | dry_run · full |
+| youtube | — · short: — |
 | multipost dial | `fb,tt,ig` |
-| took | 333.5 s |
-| run | https://github.com/holymusic1020/yt__songs_a_cong_collections_of_Public_songs_i_liked/actions/runs/49720387854 @ 9a21c53 |
+| took | 1072.1 s |
+| run | https://github.com/holymusic1020/yt__songs_a_cong_collections_of_Public_songs_i_liked/actions/runs/49738204082 @ 00c48df |
 
 ## lanes
 
 | lane | result |
 |---|---|
 | dsp | off — DSP_PACK=0 — streaming packs off |
-| fb | published |
-| fb_reel_id | 122132343399453777 |
-| ig | published (reel) |
-| ig_media_id | 18003404571013320 |
-| ig_photo | published |
-| ig_photo_id | 18351294265254651 |
-| ig_user | nixspeech |
-| tiktok_publish_id | v_pub_file~v2-1.7719758586036914177 |
-| tt | uploaded → DRAFT (boss publishes in-app) |
 
 ## 🩺 lane audit
 
