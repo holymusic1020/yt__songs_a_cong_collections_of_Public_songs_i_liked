@@ -1,5 +1,5 @@
 {
-  "episode": 112,
+  "episode": 113,
   "history": [
     {
       "episode": 1,
@@ -1456,33 +1456,22 @@
       "publish_at": "2026-12-15T10:52:00Z",
       "short_publish_at": "2026-12-15T10:16:16Z",
       "at": "2026-12-15T07:46:34+00:00"
+    },
+    {
+      "episode": 113,
+      "kind": "short",
+      "youtube_id": "eTYeaMv5g6E",
+      "video_id": null,
+      "short_id": "eTYeaMv5g6E",
+      "title": "flooded iron hall — Nix Speech (official audio)",
+      "name": "flooded iron hall",
+      "genre": "anime_titan",
+      "publish_at": "immediate",
+      "short_publish_at": "2026-12-16T07:54:02Z",
+      "at": "2026-12-16T04:46:27+00:00"
     }
   ],
   "receipts": [
-    {
-      "date": "2026-12-08",
-      "episode": 106,
-      "mode": "publish",
-      "kind": "full",
-      "genre": "lastjuly",
-      "track": "wet balcony tiles",
-      "multipost_dial": "fb,tt,ig",
-      "lanes": {
-        "fb": "published",
-        "fb_reel_id": "122130937329453777",
-        "fb_video": "published",
-        "fb_video_id": "1140709485538922",
-        "tt": "uploaded → DRAFT (boss publishes in-app)",
-        "tiktok_publish_id": "v_pub_file~v2-1.7717054933832599573",
-        "ig": "published (reel)",
-        "ig_media_id": "18140356969649499",
-        "ig_user": "nixspeech",
-        "ig_video": "off — set MULTIPOST_IG_LONG=1 to also post the long video to IG",
-        "ig_photo": "published",
-        "ig_photo_id": "18000846750028886",
-        "dsp": "off — DSP_PACK=0 — streaming packs off"
-      }
-    },
     {
       "date": "2026-12-09",
       "episode": 107,
@@ -1699,6 +1688,27 @@
       "track": "zinc roof squall",
       "multipost_dial": "fb,tt,ig",
       "lanes": {
+        "dsp": "off — DSP_PACK=0 — streaming packs off"
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "episode": 113,
+      "mode": "publish",
+      "kind": "short",
+      "genre": "anime_titan",
+      "track": "flooded iron hall",
+      "multipost_dial": "fb,tt,ig",
+      "lanes": {
+        "fb": "published",
+        "fb_reel_id": "122132343399453777",
+        "tt": "uploaded → DRAFT (boss publishes in-app)",
+        "tiktok_publish_id": "v_pub_file~v2-1.7719758586036914177",
+        "ig": "published (reel)",
+        "ig_media_id": "18003404571013320",
+        "ig_user": "nixspeech",
+        "ig_photo": "published",
+        "ig_photo_id": "18351294265254651",
         "dsp": "off — DSP_PACK=0 — streaming packs off"
       }
     }
