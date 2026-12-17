@@ -1,28 +1,19 @@
-# 📋 receipt · EP.115 · 2026-12-17
+# 📋 receipt · EP.116 · 2026-12-17
 
 | | |
 |---|---|
-| track | **wet slate balcony** (skyline_anthem) |
-| mode | publish · short |
-| youtube | — · short: https://youtu.be/0AItXzfTCFM |
+| track | **frost on harpsichord** (baroque_waltz) |
+| mode | dry_run · full |
+| youtube | — · short: — |
 | multipost dial | `fb,tt,ig` |
-| took | 1029.7 s |
-| run | https://github.com/holymusic1020/yt__songs_a_cong_collections_of_Public_songs_i_liked/actions/runs/50100668813 @ 0eaf213 |
+| took | 1070.5 s |
+| run | https://github.com/holymusic1020/yt__songs_a_cong_collections_of_Public_songs_i_liked/actions/runs/50129401260 @ dd026c4 |
 
 ## lanes
 
 | lane | result |
 |---|---|
 | dsp | off — DSP_PACK=0 — streaming packs off |
-| fb | published |
-| fb_reel_id | 122132628303453777 |
-| ig | published (reel) |
-| ig_media_id | 18457149841126732 |
-| ig_photo | published |
-| ig_photo_id | 17982357336143542 |
-| ig_user | nixspeech |
-| tiktok_publish_id | v_pub_file~v2-1.7720313839836743687 |
-| tt | uploaded → DRAFT (boss publishes in-app) |
 
 ## 🩺 lane audit
 
