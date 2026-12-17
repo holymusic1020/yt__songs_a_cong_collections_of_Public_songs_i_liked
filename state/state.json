@@ -1499,18 +1499,6 @@
   ],
   "receipts": [
     {
-      "date": "2026-12-10",
-      "episode": 108,
-      "mode": "dry_run",
-      "kind": "full",
-      "genre": "brazilian_phonk",
-      "track": "garoa nas antenas",
-      "multipost_dial": "fb,tt,ig",
-      "lanes": {
-        "dsp": "off — DSP_PACK=0 — streaming packs off"
-      }
-    },
-    {
       "date": "2026-12-11",
       "episode": 108,
       "mode": "publish",
@@ -1747,6 +1735,18 @@
         "ig_user": "nixspeech",
         "ig_photo": "published",
         "ig_photo_id": "17982357336143542",
+        "dsp": "off — DSP_PACK=0 — streaming packs off"
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "episode": 116,
+      "mode": "dry_run",
+      "kind": "full",
+      "genre": "baroque_waltz",
+      "track": "frost on harpsichord",
+      "multipost_dial": "fb,tt,ig",
+      "lanes": {
         "dsp": "off — DSP_PACK=0 — streaming packs off"
       }
     }
