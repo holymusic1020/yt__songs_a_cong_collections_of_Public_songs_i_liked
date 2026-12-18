@@ -1,5 +1,5 @@
 {
-  "episode": 115,
+  "episode": 116,
   "history": [
     {
       "episode": 1,
@@ -1495,33 +1495,22 @@
       "publish_at": "immediate",
       "short_publish_at": "2026-12-17T19:55:00Z",
       "at": "2026-12-17T16:41:16+00:00"
+    },
+    {
+      "episode": 116,
+      "kind": "full",
+      "youtube_id": "O80NaWOoPv0",
+      "video_id": "O80NaWOoPv0",
+      "short_id": "JRHN2NmT-v0",
+      "title": "tallow on marble — Nix Speech (official audio)",
+      "name": "tallow on marble",
+      "genre": "baroque_waltz",
+      "publish_at": "2026-12-18T21:14:14Z",
+      "short_publish_at": "2026-12-18T19:43:35Z",
+      "at": "2026-12-18T16:52:51+00:00"
     }
   ],
   "receipts": [
-    {
-      "date": "2026-12-11",
-      "episode": 108,
-      "mode": "publish",
-      "kind": "full",
-      "genre": "brazilian_phonk",
-      "track": "farol na garoa",
-      "multipost_dial": "fb,tt,ig",
-      "lanes": {
-        "fb": "published",
-        "fb_reel_id": "122131370997453777",
-        "fb_video": "published",
-        "fb_video_id": "1927090658662593",
-        "tt": "uploaded → DRAFT (boss publishes in-app)",
-        "tiktok_publish_id": "v_pub_file~v2-1.7717880396024760372",
-        "ig": "published (reel)",
-        "ig_media_id": "18108908441536188",
-        "ig_user": "nixspeech",
-        "ig_video": "off — set MULTIPOST_IG_LONG=1 to also post the long video to IG",
-        "ig_photo": "published",
-        "ig_photo_id": "18042829148894101",
-        "dsp": "off — DSP_PACK=0 — streaming packs off"
-      }
-    },
     {
       "date": "2026-12-11",
       "episode": 109,
@@ -1747,6 +1736,30 @@
       "track": "frost on harpsichord",
       "multipost_dial": "fb,tt,ig",
       "lanes": {
+        "dsp": "off — DSP_PACK=0 — streaming packs off"
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "episode": 116,
+      "mode": "publish",
+      "kind": "full",
+      "genre": "baroque_waltz",
+      "track": "tallow on marble",
+      "multipost_dial": "fb,tt,ig",
+      "lanes": {
+        "fb": "published",
+        "fb_reel_id": "122132786199453777",
+        "fb_video": "published",
+        "fb_video_id": "1717266000106654",
+        "tt": "uploaded → DRAFT (boss publishes in-app)",
+        "tiktok_publish_id": "v_pub_file~v2-1.7720688043425974293",
+        "ig": "published (reel)",
+        "ig_media_id": "17972114850215465",
+        "ig_user": "nixspeech",
+        "ig_video": "off — set MULTIPOST_IG_LONG=1 to also post the long video to IG",
+        "ig_photo": "published",
+        "ig_photo_id": "18097194623234211",
         "dsp": "off — DSP_PACK=0 — streaming packs off"
       }
     }
