@@ -1,33 +1,5 @@
 [
   {
-    "date": "2026-11-22",
-    "episode": 93,
-    "mode": "publish",
-    "kind": "short",
-    "genre": "dark_ambient",
-    "track": "fogged window latch",
-    "multipost_dial": "fb,tt,ig",
-    "seconds": 4421.8,
-    "youtube": {
-      "video_id": null,
-      "short_id": "ZaKPlCNNey8",
-      "watch": null,
-      "short": "https://youtu.be/ZaKPlCNNey8"
-    },
-    "lanes": {
-      "fb": "published",
-      "fb_reel_id": "122127864999453777",
-      "tt": "uploaded → DRAFT (boss publishes in-app)",
-      "tiktok_publish_id": "v_pub_file~v2-1.7711114315952523270",
-      "ig": "published (reel)",
-      "ig_media_id": "18063465122552020",
-      "ig_user": "nixspeech",
-      "ig_photo": "published",
-      "ig_photo_id": "18138387820674243",
-      "dsp": "off — DSP_PACK=0 — streaming packs off"
-    }
-  },
-  {
     "date": "2026-11-23",
     "episode": 94,
     "mode": "publish",
@@ -995,6 +967,37 @@
       "short": null
     },
     "lanes": {
+      "dsp": "off — DSP_PACK=0 — streaming packs off"
+    }
+  },
+  {
+    "date": "2026-12-18",
+    "episode": 116,
+    "mode": "publish",
+    "kind": "full",
+    "genre": "baroque_waltz",
+    "track": "tallow on marble",
+    "multipost_dial": "fb,tt,ig",
+    "seconds": 2787.2,
+    "youtube": {
+      "video_id": "O80NaWOoPv0",
+      "short_id": "JRHN2NmT-v0",
+      "watch": "https://youtu.be/O80NaWOoPv0",
+      "short": "https://youtu.be/JRHN2NmT-v0"
+    },
+    "lanes": {
+      "fb": "published",
+      "fb_reel_id": "122132786199453777",
+      "fb_video": "published",
+      "fb_video_id": "1717266000106654",
+      "tt": "uploaded → DRAFT (boss publishes in-app)",
+      "tiktok_publish_id": "v_pub_file~v2-1.7720688043425974293",
+      "ig": "published (reel)",
+      "ig_media_id": "17972114850215465",
+      "ig_user": "nixspeech",
+      "ig_video": "off — set MULTIPOST_IG_LONG=1 to also post the long video to IG",
+      "ig_photo": "published",
+      "ig_photo_id": "18097194623234211",
       "dsp": "off — DSP_PACK=0 — streaming packs off"
     }
   }
