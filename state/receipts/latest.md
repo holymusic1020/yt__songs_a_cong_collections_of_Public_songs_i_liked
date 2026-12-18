@@ -1,31 +1,19 @@
-# 📋 receipt · EP.116 · 2026-12-18
+# 📋 receipt · EP.117 · 2026-12-18
 
 | | |
 |---|---|
-| track | **tallow on marble** (baroque_waltz) |
-| mode | publish · full |
-| youtube | https://youtu.be/O80NaWOoPv0 · short: https://youtu.be/JRHN2NmT-v0 |
+| track | **the moor archive** (dark_ambient) |
+| mode | dry_run · short |
+| youtube | — · short: — |
 | multipost dial | `fb,tt,ig` |
-| took | 2787.2 s |
-| run | https://github.com/holymusic1020/yt__songs_a_cong_collections_of_Public_songs_i_liked/actions/runs/50334449110 @ 06fa031 |
+| took | 1468.8 s |
+| run | https://github.com/holymusic1020/yt__songs_a_cong_collections_of_Public_songs_i_liked/actions/runs/50360849023 @ d7f664f |
 
 ## lanes
 
 | lane | result |
 |---|---|
 | dsp | off — DSP_PACK=0 — streaming packs off |
-| fb | published |
-| fb_reel_id | 122132786199453777 |
-| fb_video | published |
-| fb_video_id | 1717266000106654 |
-| ig | published (reel) |
-| ig_media_id | 17972114850215465 |
-| ig_photo | published |
-| ig_photo_id | 18097194623234211 |
-| ig_user | nixspeech |
-| ig_video | off — set MULTIPOST_IG_LONG=1 to also post the long video to IG |
-| tiktok_publish_id | v_pub_file~v2-1.7720688043425974293 |
-| tt | uploaded → DRAFT (boss publishes in-app) |
 
 ## 🩺 lane audit
 
