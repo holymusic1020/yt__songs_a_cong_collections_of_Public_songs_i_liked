@@ -1,28 +1,19 @@
-# 📋 receipt · EP.117 · 2026-12-19
+# 📋 receipt · EP.118 · 2026-12-19
 
 | | |
 |---|---|
-| track | **wet zinc hallway** (dark_ambient) |
-| mode | publish · short |
-| youtube | — · short: https://youtu.be/DwcaLuTsClQ |
+| track | **halogen overpass** (orbit_trap) |
+| mode | dry_run · full |
+| youtube | — · short: — |
 | multipost dial | `fb,tt,ig` |
-| took | 3240.5 s |
-| run | https://github.com/holymusic1020/yt__songs_a_cong_collections_of_Public_songs_i_liked/actions/runs/50504710855 @ 23f2a53 |
+| took | 2824.7 s |
+| run | https://github.com/holymusic1020/yt__songs_a_cong_collections_of_Public_songs_i_liked/actions/runs/50520354399 @ 179461b |
 
 ## lanes
 
 | lane | result |
 |---|---|
 | dsp | off — DSP_PACK=0 — streaming packs off |
-| fb | published |
-| fb_reel_id | 122132953773453777 |
-| ig | published (reel) |
-| ig_media_id | 18132542360514045 |
-| ig_photo | published |
-| ig_photo_id | 18193578562412757 |
-| ig_user | nixspeech |
-| tiktok_publish_id | v_pub_file~v2-1.7721049963328948244 |
-| tt | uploaded → DRAFT (boss publishes in-app) |
 
 ## 🩺 lane audit
 

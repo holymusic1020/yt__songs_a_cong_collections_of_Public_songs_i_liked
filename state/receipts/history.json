@@ -1,24 +1,5 @@
 [
   {
-    "date": "2026-11-24",
-    "episode": 96,
-    "mode": "dry_run",
-    "kind": "full",
-    "genre": "deep_pop",
-    "track": "mothball anthem",
-    "multipost_dial": "fb,tt,ig",
-    "seconds": 981.5,
-    "youtube": {
-      "video_id": null,
-      "short_id": null,
-      "watch": null,
-      "short": null
-    },
-    "lanes": {
-      "dsp": "off — DSP_PACK=0 — streaming packs off"
-    }
-  },
-  {
     "date": "2026-11-25",
     "episode": 96,
     "mode": "publish",
@@ -986,6 +967,25 @@
       "ig_user": "nixspeech",
       "ig_photo": "published",
       "ig_photo_id": "18193578562412757",
+      "dsp": "off — DSP_PACK=0 — streaming packs off"
+    }
+  },
+  {
+    "date": "2026-12-19",
+    "episode": 118,
+    "mode": "dry_run",
+    "kind": "full",
+    "genre": "orbit_trap",
+    "track": "halogen overpass",
+    "multipost_dial": "fb,tt,ig",
+    "seconds": 2824.7,
+    "youtube": {
+      "video_id": null,
+      "short_id": null,
+      "watch": null,
+      "short": null
+    },
+    "lanes": {
       "dsp": "off — DSP_PACK=0 — streaming packs off"
     }
   }
