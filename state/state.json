@@ -1525,18 +1525,6 @@
   ],
   "receipts": [
     {
-      "date": "2026-12-12",
-      "episode": 110,
-      "mode": "dry_run",
-      "kind": "full",
-      "genre": "indie_waves",
-      "track": "parked car static",
-      "multipost_dial": "fb,tt,ig",
-      "lanes": {
-        "dsp": "off — DSP_PACK=0 — streaming packs off"
-      }
-    },
-    {
       "date": "2026-12-13",
       "episode": 110,
       "mode": "publish",
@@ -1773,6 +1761,18 @@
         "ig_user": "nixspeech",
         "ig_photo": "published",
         "ig_photo_id": "18193578562412757",
+        "dsp": "off — DSP_PACK=0 — streaming packs off"
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "episode": 118,
+      "mode": "dry_run",
+      "kind": "full",
+      "genre": "orbit_trap",
+      "track": "halogen overpass",
+      "multipost_dial": "fb,tt,ig",
+      "lanes": {
         "dsp": "off — DSP_PACK=0 — streaming packs off"
       }
     }
