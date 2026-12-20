@@ -1,5 +1,5 @@
 {
-  "episode": 117,
+  "episode": 118,
   "history": [
     {
       "episode": 1,
@@ -1521,33 +1521,22 @@
       "publish_at": "immediate",
       "short_publish_at": "2026-12-19T17:41:52Z",
       "at": "2026-12-19T16:18:50+00:00"
+    },
+    {
+      "episode": 118,
+      "kind": "full",
+      "youtube_id": "lAZT3IZrNCM",
+      "video_id": "lAZT3IZrNCM",
+      "short_id": "WKzpyVzvu1Y",
+      "title": "zero gravity alibi — Nix Speech (official audio)",
+      "name": "zero gravity alibi",
+      "genre": "orbit_trap",
+      "publish_at": "2026-12-20T17:45:57Z",
+      "short_publish_at": "2026-12-20T19:50:54Z",
+      "at": "2026-12-20T16:22:28+00:00"
     }
   ],
   "receipts": [
-    {
-      "date": "2026-12-13",
-      "episode": 110,
-      "mode": "publish",
-      "kind": "full",
-      "genre": "indie_waves",
-      "track": "porch light drizzle",
-      "multipost_dial": "fb,tt,ig",
-      "lanes": {
-        "fb": "published",
-        "fb_reel_id": "122131783149453777",
-        "fb_video": "published",
-        "fb_video_id": "29475875068728281",
-        "tt": "uploaded → DRAFT (boss publishes in-app)",
-        "tiktok_publish_id": "v_pub_file~v2-1.7718606740249479220",
-        "ig": "published (reel)",
-        "ig_media_id": "18032363072698897",
-        "ig_user": "nixspeech",
-        "ig_video": "off — set MULTIPOST_IG_LONG=1 to also post the long video to IG",
-        "ig_photo": "published",
-        "ig_photo_id": "18119965607011237",
-        "dsp": "off — DSP_PACK=0 — streaming packs off"
-      }
-    },
     {
       "date": "2026-12-13",
       "episode": 111,
@@ -1773,6 +1762,30 @@
       "track": "halogen overpass",
       "multipost_dial": "fb,tt,ig",
       "lanes": {
+        "dsp": "off — DSP_PACK=0 — streaming packs off"
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "episode": 118,
+      "mode": "publish",
+      "kind": "full",
+      "genre": "orbit_trap",
+      "track": "zero gravity alibi",
+      "multipost_dial": "fb,tt,ig",
+      "lanes": {
+        "fb": "published",
+        "fb_reel_id": "122133125463453777",
+        "fb_video": "published",
+        "fb_video_id": "1049308820781679",
+        "tt": "uploaded → DRAFT (boss publishes in-app)",
+        "tiktok_publish_id": "v_pub_file~v2-1.7721422108479490055",
+        "ig": "published (reel)",
+        "ig_media_id": "18141506437654955",
+        "ig_user": "nixspeech",
+        "ig_video": "off — set MULTIPOST_IG_LONG=1 to also post the long video to IG",
+        "ig_photo": "published",
+        "ig_photo_id": "17921907525263882",
         "dsp": "off — DSP_PACK=0 — streaming packs off"
       }
     }
