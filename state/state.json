@@ -1538,18 +1538,6 @@
   ],
   "receipts": [
     {
-      "date": "2026-12-13",
-      "episode": 111,
-      "mode": "dry_run",
-      "kind": "short",
-      "genre": "lambs_teeth",
-      "track": "asphalt terrace",
-      "multipost_dial": "fb,tt,ig",
-      "lanes": {
-        "dsp": "off — DSP_PACK=0 — streaming packs off"
-      }
-    },
-    {
       "date": "2026-12-14",
       "episode": 111,
       "mode": "publish",
@@ -1786,6 +1774,18 @@
         "ig_video": "off — set MULTIPOST_IG_LONG=1 to also post the long video to IG",
         "ig_photo": "published",
         "ig_photo_id": "17921907525263882",
+        "dsp": "off — DSP_PACK=0 — streaming packs off"
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "episode": 119,
+      "mode": "dry_run",
+      "kind": "short",
+      "genre": "lofi",
+      "track": "drizzle on tile",
+      "multipost_dial": "fb,tt,ig",
+      "lanes": {
         "dsp": "off — DSP_PACK=0 — streaming packs off"
       }
     }
