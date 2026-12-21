@@ -1551,18 +1551,6 @@
   ],
   "receipts": [
     {
-      "date": "2026-12-14",
-      "episode": 112,
-      "mode": "dry_run",
-      "kind": "full",
-      "genre": "god_in_the_bass",
-      "track": "fogged attic pane",
-      "multipost_dial": "fb,tt,ig",
-      "lanes": {
-        "dsp": "off — DSP_PACK=0 — streaming packs off"
-      }
-    },
-    {
       "date": "2026-12-15",
       "episode": 112,
       "mode": "publish",
@@ -1799,6 +1787,18 @@
         "ig_user": "nixspeech",
         "ig_photo": "published",
         "ig_photo_id": "18060035543808247",
+        "dsp": "off — DSP_PACK=0 — streaming packs off"
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "episode": 120,
+      "mode": "dry_run",
+      "kind": "full",
+      "genre": "deep_pop",
+      "track": "asphalt vapor",
+      "multipost_dial": "fb,tt,ig",
+      "lanes": {
         "dsp": "off — DSP_PACK=0 — streaming packs off"
       }
     }
