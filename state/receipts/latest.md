@@ -1,19 +1,28 @@
-# 📋 receipt · EP.119 · 2026-12-20
+# 📋 receipt · EP.119 · 2026-12-21
 
 | | |
 |---|---|
-| track | **drizzle on tile** (lofi) |
-| mode | dry_run · short |
-| youtube | — · short: — |
+| track | **streetlights on linoleum** (lofi) |
+| mode | publish · short |
+| youtube | — · short: https://youtu.be/-i3Zf3Hib6s |
 | multipost dial | `fb,tt,ig` |
-| took | 1583.3 s |
-| run | https://github.com/holymusic1020/yt__songs_a_cong_collections_of_Public_songs_i_liked/actions/runs/50660180786 @ 5978960 |
+| took | 1522.5 s |
+| run | https://github.com/holymusic1020/yt__songs_a_cong_collections_of_Public_songs_i_liked/actions/runs/50883745704 @ de353c8 |
 
 ## lanes
 
 | lane | result |
 |---|---|
 | dsp | off — DSP_PACK=0 — streaming packs off |
+| fb | published |
+| fb_reel_id | 122133338403453777 |
+| ig | published (reel) |
+| ig_media_id | 18080606252466428 |
+| ig_photo | published |
+| ig_photo_id | 18060035543808247 |
+| ig_user | nixspeech |
+| tiktok_publish_id | v_pub_file~v2-1.7721849781022296071 |
+| tt | uploaded → DRAFT (boss publishes in-app) |
 
 ## 🩺 lane audit
 

@@ -1,33 +1,5 @@
 [
   {
-    "date": "2026-11-26",
-    "episode": 97,
-    "mode": "publish",
-    "kind": "short",
-    "genre": "drift_phonk",
-    "track": "graveyard shift deluxe",
-    "multipost_dial": "fb,tt,ig",
-    "seconds": 1935.2,
-    "youtube": {
-      "video_id": null,
-      "short_id": "z1Tc4QEkVk0",
-      "watch": null,
-      "short": "https://youtu.be/z1Tc4QEkVk0"
-    },
-    "lanes": {
-      "fb": "published",
-      "fb_reel_id": "122128557021453777",
-      "tt": "uploaded → DRAFT (boss publishes in-app)",
-      "tiktok_publish_id": "v_pub_file~v2-1.7712572556632524807",
-      "ig": "published (reel)",
-      "ig_media_id": "18186424402426001",
-      "ig_user": "nixspeech",
-      "ig_photo": "published",
-      "ig_photo_id": "18148325860608448",
-      "dsp": "off — DSP_PACK=0 — streaming packs off"
-    }
-  },
-  {
     "date": "2026-11-27",
     "episode": 98,
     "mode": "publish",
@@ -986,6 +958,34 @@
       "short": null
     },
     "lanes": {
+      "dsp": "off — DSP_PACK=0 — streaming packs off"
+    }
+  },
+  {
+    "date": "2026-12-21",
+    "episode": 119,
+    "mode": "publish",
+    "kind": "short",
+    "genre": "lofi",
+    "track": "streetlights on linoleum",
+    "multipost_dial": "fb,tt,ig",
+    "seconds": 1522.5,
+    "youtube": {
+      "video_id": null,
+      "short_id": "-i3Zf3Hib6s",
+      "watch": null,
+      "short": "https://youtu.be/-i3Zf3Hib6s"
+    },
+    "lanes": {
+      "fb": "published",
+      "fb_reel_id": "122133338403453777",
+      "tt": "uploaded → DRAFT (boss publishes in-app)",
+      "tiktok_publish_id": "v_pub_file~v2-1.7721849781022296071",
+      "ig": "published (reel)",
+      "ig_media_id": "18080606252466428",
+      "ig_user": "nixspeech",
+      "ig_photo": "published",
+      "ig_photo_id": "18060035543808247",
       "dsp": "off — DSP_PACK=0 — streaming packs off"
     }
   }
