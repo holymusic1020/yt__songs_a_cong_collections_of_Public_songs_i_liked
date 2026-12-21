@@ -1,5 +1,5 @@
 {
-  "episode": 118,
+  "episode": 119,
   "history": [
     {
       "episode": 1,
@@ -1534,30 +1534,22 @@
       "publish_at": "2026-12-20T17:45:57Z",
       "short_publish_at": "2026-12-20T19:50:54Z",
       "at": "2026-12-20T16:22:28+00:00"
+    },
+    {
+      "episode": 119,
+      "kind": "short",
+      "youtube_id": "-i3Zf3Hib6s",
+      "video_id": null,
+      "short_id": "-i3Zf3Hib6s",
+      "title": "streetlights on linoleum — Nix Speech (official audio)",
+      "name": "streetlights on linoleum",
+      "genre": "lofi",
+      "publish_at": "immediate",
+      "short_publish_at": "2026-12-21T21:15:47Z",
+      "at": "2026-12-21T20:01:08+00:00"
     }
   ],
   "receipts": [
-    {
-      "date": "2026-12-14",
-      "episode": 111,
-      "mode": "publish",
-      "kind": "short",
-      "genre": "lambs_teeth",
-      "track": "radiator at four",
-      "multipost_dial": "fb,tt,ig",
-      "lanes": {
-        "fb": "published",
-        "fb_reel_id": "122131990365453777",
-        "tt": "uploaded → DRAFT (boss publishes in-app)",
-        "tiktok_publish_id": "v_pub_file~v2-1.7718990417844504582",
-        "ig": "published (reel)",
-        "ig_media_id": "17935928703167545",
-        "ig_user": "nixspeech",
-        "ig_photo": "published",
-        "ig_photo_id": "18082218107435192",
-        "dsp": "off — DSP_PACK=0 — streaming packs off"
-      }
-    },
     {
       "date": "2026-12-14",
       "episode": 112,
@@ -1786,6 +1778,27 @@
       "track": "drizzle on tile",
       "multipost_dial": "fb,tt,ig",
       "lanes": {
+        "dsp": "off — DSP_PACK=0 — streaming packs off"
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "episode": 119,
+      "mode": "publish",
+      "kind": "short",
+      "genre": "lofi",
+      "track": "streetlights on linoleum",
+      "multipost_dial": "fb,tt,ig",
+      "lanes": {
+        "fb": "published",
+        "fb_reel_id": "122133338403453777",
+        "tt": "uploaded → DRAFT (boss publishes in-app)",
+        "tiktok_publish_id": "v_pub_file~v2-1.7721849781022296071",
+        "ig": "published (reel)",
+        "ig_media_id": "18080606252466428",
+        "ig_user": "nixspeech",
+        "ig_photo": "published",
+        "ig_photo_id": "18060035543808247",
         "dsp": "off — DSP_PACK=0 — streaming packs off"
       }
     }
