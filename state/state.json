@@ -1564,18 +1564,6 @@
   ],
   "receipts": [
     {
-      "date": "2026-12-15",
-      "episode": 113,
-      "mode": "dry_run",
-      "kind": "short",
-      "genre": "anime_titan",
-      "track": "zinc roof squall",
-      "multipost_dial": "fb,tt,ig",
-      "lanes": {
-        "dsp": "off — DSP_PACK=0 — streaming packs off"
-      }
-    },
-    {
       "date": "2026-12-16",
       "episode": 113,
       "mode": "publish",
@@ -1812,6 +1800,18 @@
         "ig_video": "off — set MULTIPOST_IG_LONG=1 to also post the long video to IG",
         "ig_photo": "published",
         "ig_photo_id": "18130018972721463",
+        "dsp": "off — DSP_PACK=0 — streaming packs off"
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "episode": 121,
+      "mode": "dry_run",
+      "kind": "short",
+      "genre": "drift_phonk",
+      "track": "asphalt embers",
+      "multipost_dial": "fb,tt,ig",
+      "lanes": {
         "dsp": "off — DSP_PACK=0 — streaming packs off"
       }
     }
