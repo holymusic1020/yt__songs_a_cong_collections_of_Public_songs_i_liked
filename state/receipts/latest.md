@@ -1,28 +1,19 @@
-# 📋 receipt · EP.121 · 2026-12-23
+# 📋 receipt · EP.122 · 2026-12-23
 
 | | |
 |---|---|
-| track | **damp overpass static** (drift_phonk) |
-| mode | publish · short |
-| youtube | — · short: https://youtu.be/ZId-lxXUdO8 |
+| track | **petrol ballroom** (villain_pop) |
+| mode | dry_run · full |
+| youtube | — · short: — |
 | multipost dial | `fb,tt,ig` |
-| took | 2493.1 s |
-| run | https://github.com/holymusic1020/yt__songs_a_cong_collections_of_Public_songs_i_liked/actions/runs/51390536682 @ 4ff910f |
+| took | 1013.6 s |
+| run | https://github.com/holymusic1020/yt__songs_a_cong_collections_of_Public_songs_i_liked/actions/runs/51422085507 @ 81d1229 |
 
 ## lanes
 
 | lane | result |
 |---|---|
 | dsp | off — DSP_PACK=0 — streaming packs off |
-| fb | published |
-| fb_reel_id | 122133700689453777 |
-| ig | published (reel) |
-| ig_media_id | 18135226634306104 |
-| ig_photo | published |
-| ig_photo_id | 18141138364671655 |
-| ig_user | nixspeech |
-| tiktok_publish_id | v_pub_file~v2-1.7722557632537266196 |
-| tt | uploaded → DRAFT (boss publishes in-app) |
 
 ## 🩺 lane audit
 
