@@ -1,5 +1,5 @@
 {
-  "episode": 120,
+  "episode": 121,
   "history": [
     {
       "episode": 1,
@@ -1560,30 +1560,22 @@
       "publish_at": "2026-12-22T22:08:27Z",
       "short_publish_at": "2026-12-22T19:30:35Z",
       "at": "2026-12-22T17:33:27+00:00"
+    },
+    {
+      "episode": 121,
+      "kind": "short",
+      "youtube_id": "ZId-lxXUdO8",
+      "video_id": null,
+      "short_id": "ZId-lxXUdO8",
+      "title": "damp overpass static — Nix Speech (official audio)",
+      "name": "damp overpass static",
+      "genre": "drift_phonk",
+      "publish_at": "immediate",
+      "short_publish_at": "2026-12-23T18:56:52Z",
+      "at": "2026-12-23T17:49:25+00:00"
     }
   ],
   "receipts": [
-    {
-      "date": "2026-12-16",
-      "episode": 113,
-      "mode": "publish",
-      "kind": "short",
-      "genre": "anime_titan",
-      "track": "flooded iron hall",
-      "multipost_dial": "fb,tt,ig",
-      "lanes": {
-        "fb": "published",
-        "fb_reel_id": "122132343399453777",
-        "tt": "uploaded → DRAFT (boss publishes in-app)",
-        "tiktok_publish_id": "v_pub_file~v2-1.7719758586036914177",
-        "ig": "published (reel)",
-        "ig_media_id": "18003404571013320",
-        "ig_user": "nixspeech",
-        "ig_photo": "published",
-        "ig_photo_id": "18351294265254651",
-        "dsp": "off — DSP_PACK=0 — streaming packs off"
-      }
-    },
     {
       "date": "2026-12-16",
       "episode": 114,
@@ -1812,6 +1804,27 @@
       "track": "asphalt embers",
       "multipost_dial": "fb,tt,ig",
       "lanes": {
+        "dsp": "off — DSP_PACK=0 — streaming packs off"
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "episode": 121,
+      "mode": "publish",
+      "kind": "short",
+      "genre": "drift_phonk",
+      "track": "damp overpass static",
+      "multipost_dial": "fb,tt,ig",
+      "lanes": {
+        "fb": "published",
+        "fb_reel_id": "122133700689453777",
+        "tt": "uploaded → DRAFT (boss publishes in-app)",
+        "tiktok_publish_id": "v_pub_file~v2-1.7722557632537266196",
+        "ig": "published (reel)",
+        "ig_media_id": "18135226634306104",
+        "ig_user": "nixspeech",
+        "ig_photo": "published",
+        "ig_photo_id": "18141138364671655",
         "dsp": "off — DSP_PACK=0 — streaming packs off"
       }
     }
