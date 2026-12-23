@@ -1,19 +1,28 @@
-# 📋 receipt · EP.121 · 2026-12-22
+# 📋 receipt · EP.121 · 2026-12-23
 
 | | |
 |---|---|
-| track | **asphalt embers** (drift_phonk) |
-| mode | dry_run · short |
-| youtube | — · short: — |
+| track | **damp overpass static** (drift_phonk) |
+| mode | publish · short |
+| youtube | — · short: https://youtu.be/ZId-lxXUdO8 |
 | multipost dial | `fb,tt,ig` |
-| took | 1387.5 s |
-| run | https://github.com/holymusic1020/yt__songs_a_cong_collections_of_Public_songs_i_liked/actions/runs/51156768935 @ 76ff9a6 |
+| took | 2493.1 s |
+| run | https://github.com/holymusic1020/yt__songs_a_cong_collections_of_Public_songs_i_liked/actions/runs/51390536682 @ 4ff910f |
 
 ## lanes
 
 | lane | result |
 |---|---|
 | dsp | off — DSP_PACK=0 — streaming packs off |
+| fb | published |
+| fb_reel_id | 122133700689453777 |
+| ig | published (reel) |
+| ig_media_id | 18135226634306104 |
+| ig_photo | published |
+| ig_photo_id | 18141138364671655 |
+| ig_user | nixspeech |
+| tiktok_publish_id | v_pub_file~v2-1.7722557632537266196 |
+| tt | uploaded → DRAFT (boss publishes in-app) |
 
 ## 🩺 lane audit
 
