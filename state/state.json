@@ -1590,18 +1590,6 @@
   ],
   "receipts": [
     {
-      "date": "2026-12-17",
-      "episode": 116,
-      "mode": "dry_run",
-      "kind": "full",
-      "genre": "baroque_waltz",
-      "track": "frost on harpsichord",
-      "multipost_dial": "fb,tt,ig",
-      "lanes": {
-        "dsp": "off — DSP_PACK=0 — streaming packs off"
-      }
-    },
-    {
       "date": "2026-12-18",
       "episode": 116,
       "mode": "publish",
@@ -1829,6 +1817,18 @@
         "ig_video": "off — set MULTIPOST_IG_LONG=1 to also post the long video to IG",
         "ig_photo": "published",
         "ig_photo_id": "18103170281442140",
+        "dsp": "off — DSP_PACK=0 — streaming packs off"
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "episode": 123,
+      "mode": "dry_run",
+      "kind": "short",
+      "genre": "chart_pop",
+      "track": "fogged lobby glass",
+      "multipost_dial": "fb,tt,ig",
+      "lanes": {
         "dsp": "off — DSP_PACK=0 — streaming packs off"
       }
     }
