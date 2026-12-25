@@ -1,5 +1,5 @@
 {
-  "episode": 122,
+  "episode": 123,
   "history": [
     {
       "episode": 1,
@@ -1586,33 +1586,22 @@
       "publish_at": "2026-12-24T22:02:33Z",
       "short_publish_at": "2026-12-24T18:40:12Z",
       "at": "2026-12-24T17:32:50+00:00"
+    },
+    {
+      "episode": 123,
+      "kind": "short",
+      "youtube_id": "oG_rZFzRVMI",
+      "video_id": null,
+      "short_id": "oG_rZFzRVMI",
+      "title": "wet taxi leather — Nix Speech (official audio)",
+      "name": "wet taxi leather",
+      "genre": "chart_pop",
+      "publish_at": "immediate",
+      "short_publish_at": "2026-12-25T18:48:01Z",
+      "at": "2026-12-25T17:24:16+00:00"
     }
   ],
   "receipts": [
-    {
-      "date": "2026-12-18",
-      "episode": 116,
-      "mode": "publish",
-      "kind": "full",
-      "genre": "baroque_waltz",
-      "track": "tallow on marble",
-      "multipost_dial": "fb,tt,ig",
-      "lanes": {
-        "fb": "published",
-        "fb_reel_id": "122132786199453777",
-        "fb_video": "published",
-        "fb_video_id": "1717266000106654",
-        "tt": "uploaded → DRAFT (boss publishes in-app)",
-        "tiktok_publish_id": "v_pub_file~v2-1.7720688043425974293",
-        "ig": "published (reel)",
-        "ig_media_id": "17972114850215465",
-        "ig_user": "nixspeech",
-        "ig_video": "off — set MULTIPOST_IG_LONG=1 to also post the long video to IG",
-        "ig_photo": "published",
-        "ig_photo_id": "18097194623234211",
-        "dsp": "off — DSP_PACK=0 — streaming packs off"
-      }
-    },
     {
       "date": "2026-12-18",
       "episode": 117,
@@ -1829,6 +1818,27 @@
       "track": "fogged lobby glass",
       "multipost_dial": "fb,tt,ig",
       "lanes": {
+        "dsp": "off — DSP_PACK=0 — streaming packs off"
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "episode": 123,
+      "mode": "publish",
+      "kind": "short",
+      "genre": "chart_pop",
+      "track": "wet taxi leather",
+      "multipost_dial": "fb,tt,ig",
+      "lanes": {
+        "fb": "published",
+        "fb_reel_id": "122134037385453777",
+        "tt": "uploaded → DRAFT (boss publishes in-app)",
+        "tiktok_publish_id": "v_pub_file~v2-1.7723293385817704455",
+        "ig": "published (reel)",
+        "ig_media_id": "18029887409936829",
+        "ig_user": "nixspeech",
+        "ig_photo": "published",
+        "ig_photo_id": "17932603587445791",
         "dsp": "off — DSP_PACK=0 — streaming packs off"
       }
     }
