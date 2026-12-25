@@ -1603,18 +1603,6 @@
   ],
   "receipts": [
     {
-      "date": "2026-12-18",
-      "episode": 117,
-      "mode": "dry_run",
-      "kind": "short",
-      "genre": "dark_ambient",
-      "track": "the moor archive",
-      "multipost_dial": "fb,tt,ig",
-      "lanes": {
-        "dsp": "off — DSP_PACK=0 — streaming packs off"
-      }
-    },
-    {
       "date": "2026-12-19",
       "episode": 117,
       "mode": "publish",
@@ -1839,6 +1827,18 @@
         "ig_user": "nixspeech",
         "ig_photo": "published",
         "ig_photo_id": "17932603587445791",
+        "dsp": "off — DSP_PACK=0 — streaming packs off"
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "episode": 124,
+      "mode": "dry_run",
+      "kind": "full",
+      "genre": "melodic_trap",
+      "track": "drizzle on velvet",
+      "multipost_dial": "fb,tt,ig",
+      "lanes": {
         "dsp": "off — DSP_PACK=0 — streaming packs off"
       }
     }
