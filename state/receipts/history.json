@@ -1,37 +1,6 @@
 [
   {
     "date": "2026-12-02",
-    "episode": 102,
-    "mode": "publish",
-    "kind": "full",
-    "genre": "phonk_mafia",
-    "track": "damp marble parlor",
-    "multipost_dial": "fb,tt,ig",
-    "seconds": 2088.1,
-    "youtube": {
-      "video_id": "X3mFsMwSp28",
-      "short_id": "pAr6TMbzqRA",
-      "watch": "https://youtu.be/X3mFsMwSp28",
-      "short": "https://youtu.be/pAr6TMbzqRA"
-    },
-    "lanes": {
-      "fb": "published",
-      "fb_reel_id": "122129574087453777",
-      "fb_video": "published",
-      "fb_video_id": "926205830481390",
-      "tt": "uploaded → DRAFT (boss publishes in-app)",
-      "tiktok_publish_id": "v_pub_file~v2-1.7714615237642586132",
-      "ig": "published (reel)",
-      "ig_media_id": "18146735527619706",
-      "ig_user": "nixspeech",
-      "ig_video": "off — set MULTIPOST_IG_LONG=1 to also post the long video to IG",
-      "ig_photo": "published",
-      "ig_photo_id": "17987240765904627",
-      "dsp": "off — DSP_PACK=0 — streaming packs off"
-    }
-  },
-  {
-    "date": "2026-12-02",
     "episode": 103,
     "mode": "dry_run",
     "kind": "short",
@@ -987,6 +956,25 @@
       "ig_user": "nixspeech",
       "ig_photo": "published",
       "ig_photo_id": "17932603587445791",
+      "dsp": "off — DSP_PACK=0 — streaming packs off"
+    }
+  },
+  {
+    "date": "2026-12-25",
+    "episode": 124,
+    "mode": "dry_run",
+    "kind": "full",
+    "genre": "melodic_trap",
+    "track": "drizzle on velvet",
+    "multipost_dial": "fb,tt,ig",
+    "seconds": 1187.6,
+    "youtube": {
+      "video_id": null,
+      "short_id": null,
+      "watch": null,
+      "short": null
+    },
+    "lanes": {
       "dsp": "off — DSP_PACK=0 — streaming packs off"
     }
   }

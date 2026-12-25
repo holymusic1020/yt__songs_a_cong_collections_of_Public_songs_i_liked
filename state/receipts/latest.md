@@ -1,28 +1,19 @@
-# 📋 receipt · EP.123 · 2026-12-25
+# 📋 receipt · EP.124 · 2026-12-25
 
 | | |
 |---|---|
-| track | **wet taxi leather** (chart_pop) |
-| mode | publish · short |
-| youtube | — · short: https://youtu.be/oG_rZFzRVMI |
+| track | **drizzle on velvet** (melodic_trap) |
+| mode | dry_run · full |
+| youtube | — · short: — |
 | multipost dial | `fb,tt,ig` |
-| took | 889.4 s |
-| run | https://github.com/holymusic1020/yt__songs_a_cong_collections_of_Public_songs_i_liked/actions/runs/51819686131 @ dcbdd61 |
+| took | 1187.6 s |
+| run | https://github.com/holymusic1020/yt__songs_a_cong_collections_of_Public_songs_i_liked/actions/runs/51836562607 @ c9571f3 |
 
 ## lanes
 
 | lane | result |
 |---|---|
 | dsp | off — DSP_PACK=0 — streaming packs off |
-| fb | published |
-| fb_reel_id | 122134037385453777 |
-| ig | published (reel) |
-| ig_media_id | 18029887409936829 |
-| ig_photo | published |
-| ig_photo_id | 17932603587445791 |
-| ig_user | nixspeech |
-| tiktok_publish_id | v_pub_file~v2-1.7723293385817704455 |
-| tt | uploaded → DRAFT (boss publishes in-app) |
 
 ## 🩺 lane audit
 
