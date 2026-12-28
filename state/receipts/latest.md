@@ -1,31 +1,19 @@
-# 📋 receipt · EP.124 · 2026-12-28
+# 📋 receipt · EP.125 · 2026-12-28
 
 | | |
 |---|---|
-| track | **honey brakelights** (melodic_trap) |
-| mode | publish · full |
-| youtube | https://youtu.be/cnm12kX_fh8 · short: https://youtu.be/cqYsBgBDUl0 |
+| track | **barefoot ledger** (summer_rap) |
+| mode | dry_run · short |
+| youtube | — · short: — |
 | multipost dial | `fb,tt,ig` |
-| took | 4356.9 s |
-| run | https://github.com/holymusic1020/yt__songs_a_cong_collections_of_Public_songs_i_liked/actions/runs/52381639633 @ 9ec2aaf |
+| took | 218.4 s |
+| run | https://github.com/holymusic1020/yt__songs_a_cong_collections_of_Public_songs_i_liked/actions/runs/52409272021 @ c366614 |
 
 ## lanes
 
 | lane | result |
 |---|---|
 | dsp | off — DSP_PACK=0 — streaming packs off |
-| fb | published |
-| fb_reel_id | 122134587069453777 |
-| fb_video | published |
-| fb_video_id | 1736231511493172 |
-| ig | published (reel) |
-| ig_media_id | 17899322925436162 |
-| ig_photo | published |
-| ig_photo_id | 18124692383097504 |
-| ig_user | nixspeech |
-| ig_video | off — set MULTIPOST_IG_LONG=1 to also post the long video to IG |
-| tiktok_publish_id | v_pub_file~v2-1.7724469322533423125 |
-| tt | uploaded → DRAFT (boss publishes in-app) |
 
 ## 🩺 lane audit
 
