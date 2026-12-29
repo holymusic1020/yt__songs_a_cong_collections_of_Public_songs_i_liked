@@ -1,24 +1,5 @@
 [
   {
-    "date": "2026-12-04",
-    "episode": 104,
-    "mode": "dry_run",
-    "kind": "full",
-    "genre": "emo_rap",
-    "track": "moonburn therapy",
-    "multipost_dial": "fb,tt,ig",
-    "seconds": 249.9,
-    "youtube": {
-      "video_id": null,
-      "short_id": null,
-      "watch": null,
-      "short": null
-    },
-    "lanes": {
-      "dsp": "off — DSP_PACK=0 — streaming packs off"
-    }
-  },
-  {
     "date": "2026-12-05",
     "episode": 104,
     "mode": "publish",
@@ -978,6 +959,34 @@
       "short": null
     },
     "lanes": {
+      "dsp": "off — DSP_PACK=0 — streaming packs off"
+    }
+  },
+  {
+    "date": "2026-12-29",
+    "episode": 125,
+    "mode": "publish",
+    "kind": "short",
+    "genre": "summer_rap",
+    "track": "humid balcony",
+    "multipost_dial": "fb,tt,ig",
+    "seconds": 387.0,
+    "youtube": {
+      "video_id": null,
+      "short_id": "YvfOnGLAREE",
+      "watch": null,
+      "short": "https://youtu.be/YvfOnGLAREE"
+    },
+    "lanes": {
+      "fb": "published",
+      "fb_reel_id": "122134737723453777",
+      "tt": "uploaded → DRAFT (boss publishes in-app)",
+      "tiktok_publish_id": "v_pub_file~v2-1.7724786020637558785",
+      "ig": "published (reel)",
+      "ig_media_id": "18113812031358470",
+      "ig_user": "nixspeech",
+      "ig_photo": "published",
+      "ig_photo_id": "18061530794581567",
       "dsp": "off — DSP_PACK=0 — streaming packs off"
     }
   }

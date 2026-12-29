@@ -1,19 +1,28 @@
-# 📋 receipt · EP.125 · 2026-12-28
+# 📋 receipt · EP.125 · 2026-12-29
 
 | | |
 |---|---|
-| track | **barefoot ledger** (summer_rap) |
-| mode | dry_run · short |
-| youtube | — · short: — |
+| track | **humid balcony** (summer_rap) |
+| mode | publish · short |
+| youtube | — · short: https://youtu.be/YvfOnGLAREE |
 | multipost dial | `fb,tt,ig` |
-| took | 218.4 s |
-| run | https://github.com/holymusic1020/yt__songs_a_cong_collections_of_Public_songs_i_liked/actions/runs/52409272021 @ c366614 |
+| took | 387.0 s |
+| run | https://github.com/holymusic1020/yt__songs_a_cong_collections_of_Public_songs_i_liked/actions/runs/52579044627 @ 52ae591 |
 
 ## lanes
 
 | lane | result |
 |---|---|
 | dsp | off — DSP_PACK=0 — streaming packs off |
+| fb | published |
+| fb_reel_id | 122134737723453777 |
+| ig | published (reel) |
+| ig_media_id | 18113812031358470 |
+| ig_photo | published |
+| ig_photo_id | 18061530794581567 |
+| ig_user | nixspeech |
+| tiktok_publish_id | v_pub_file~v2-1.7724786020637558785 |
+| tt | uploaded → DRAFT (boss publishes in-app) |
 
 ## 🩺 lane audit
 
