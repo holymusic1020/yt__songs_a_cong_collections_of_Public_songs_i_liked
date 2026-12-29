@@ -1629,18 +1629,6 @@
   ],
   "receipts": [
     {
-      "date": "2026-12-20",
-      "episode": 119,
-      "mode": "dry_run",
-      "kind": "short",
-      "genre": "lofi",
-      "track": "drizzle on tile",
-      "multipost_dial": "fb,tt,ig",
-      "lanes": {
-        "dsp": "off — DSP_PACK=0 — streaming packs off"
-      }
-    },
-    {
       "date": "2026-12-21",
       "episode": 119,
       "mode": "publish",
@@ -1865,6 +1853,18 @@
         "ig_user": "nixspeech",
         "ig_photo": "published",
         "ig_photo_id": "18061530794581567",
+        "dsp": "off — DSP_PACK=0 — streaming packs off"
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "episode": 126,
+      "mode": "dry_run",
+      "kind": "full",
+      "genre": "phonk_mafia",
+      "track": "smoke over marble",
+      "multipost_dial": "fb,tt,ig",
+      "lanes": {
         "dsp": "off — DSP_PACK=0 — streaming packs off"
       }
     }
