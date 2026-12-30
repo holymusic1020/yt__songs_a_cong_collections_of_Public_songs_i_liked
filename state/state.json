@@ -1,5 +1,5 @@
 {
-  "episode": 125,
+  "episode": 126,
   "history": [
     {
       "episode": 1,
@@ -1625,30 +1625,22 @@
       "publish_at": "immediate",
       "short_publish_at": "2026-12-29T20:40:14Z",
       "at": "2026-12-29T17:55:30+00:00"
+    },
+    {
+      "episode": 126,
+      "kind": "full",
+      "youtube_id": "IdZFwqGpIXE",
+      "video_id": "IdZFwqGpIXE",
+      "short_id": "FpNoIVesczA",
+      "title": "blackmarket hymn — Nix Speech (official audio)",
+      "name": "blackmarket hymn",
+      "genre": "phonk_mafia",
+      "publish_at": "2026-12-30T21:02:24Z",
+      "short_publish_at": "2026-12-30T21:15:29Z",
+      "at": "2026-12-30T18:18:38+00:00"
     }
   ],
   "receipts": [
-    {
-      "date": "2026-12-21",
-      "episode": 119,
-      "mode": "publish",
-      "kind": "short",
-      "genre": "lofi",
-      "track": "streetlights on linoleum",
-      "multipost_dial": "fb,tt,ig",
-      "lanes": {
-        "fb": "published",
-        "fb_reel_id": "122133338403453777",
-        "tt": "uploaded → DRAFT (boss publishes in-app)",
-        "tiktok_publish_id": "v_pub_file~v2-1.7721849781022296071",
-        "ig": "published (reel)",
-        "ig_media_id": "18080606252466428",
-        "ig_user": "nixspeech",
-        "ig_photo": "published",
-        "ig_photo_id": "18060035543808247",
-        "dsp": "off — DSP_PACK=0 — streaming packs off"
-      }
-    },
     {
       "date": "2026-12-21",
       "episode": 120,
@@ -1865,6 +1857,30 @@
       "track": "smoke over marble",
       "multipost_dial": "fb,tt,ig",
       "lanes": {
+        "dsp": "off — DSP_PACK=0 — streaming packs off"
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "episode": 126,
+      "mode": "publish",
+      "kind": "full",
+      "genre": "phonk_mafia",
+      "track": "blackmarket hymn",
+      "multipost_dial": "fb,tt,ig",
+      "lanes": {
+        "fb": "published",
+        "fb_reel_id": "122134911975453777",
+        "fb_video": "published",
+        "fb_video_id": "1936002970548129",
+        "tt": "uploaded → DRAFT (boss publishes in-app)",
+        "tiktok_publish_id": "v_pub_file~v2-1.7725162787451373589",
+        "ig": "published (reel)",
+        "ig_media_id": "18134324317909420",
+        "ig_user": "nixspeech",
+        "ig_video": "off — set MULTIPOST_IG_LONG=1 to also post the long video to IG",
+        "ig_photo": "published",
+        "ig_photo_id": "18088652387391069",
         "dsp": "off — DSP_PACK=0 — streaming packs off"
       }
     }
