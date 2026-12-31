@@ -1,36 +1,5 @@
 [
   {
-    "date": "2026-12-08",
-    "episode": 106,
-    "mode": "publish",
-    "kind": "full",
-    "genre": "lastjuly",
-    "track": "wet balcony tiles",
-    "multipost_dial": "fb,tt,ig",
-    "seconds": 377.3,
-    "youtube": {
-      "video_id": "JHetqEbQMHA",
-      "short_id": "-NZjkzT_6mM",
-      "watch": "https://youtu.be/JHetqEbQMHA",
-      "short": "https://youtu.be/-NZjkzT_6mM"
-    },
-    "lanes": {
-      "fb": "published",
-      "fb_reel_id": "122130937329453777",
-      "fb_video": "published",
-      "fb_video_id": "1140709485538922",
-      "tt": "uploaded → DRAFT (boss publishes in-app)",
-      "tiktok_publish_id": "v_pub_file~v2-1.7717054933832599573",
-      "ig": "published (reel)",
-      "ig_media_id": "18140356969649499",
-      "ig_user": "nixspeech",
-      "ig_video": "off — set MULTIPOST_IG_LONG=1 to also post the long video to IG",
-      "ig_photo": "published",
-      "ig_photo_id": "18000846750028886",
-      "dsp": "off — DSP_PACK=0 — streaming packs off"
-    }
-  },
-  {
     "date": "2026-12-09",
     "episode": 107,
     "mode": "dry_run",
@@ -978,6 +947,34 @@
       "short": null
     },
     "lanes": {
+      "dsp": "off — DSP_PACK=0 — streaming packs off"
+    }
+  },
+  {
+    "date": "2026-12-31",
+    "episode": 127,
+    "mode": "publish",
+    "kind": "short",
+    "genre": "velvet_fang",
+    "track": "wet silk intercom",
+    "multipost_dial": "fb,tt,ig",
+    "seconds": 1261.1,
+    "youtube": {
+      "video_id": null,
+      "short_id": "yxnBFG6urUs",
+      "watch": null,
+      "short": "https://youtu.be/yxnBFG6urUs"
+    },
+    "lanes": {
+      "fb": "published",
+      "fb_reel_id": "122135079675453777",
+      "tt": "uploaded → DRAFT (boss publishes in-app)",
+      "tiktok_publish_id": "v_pub_file~v2-1.7725531388082128917",
+      "ig": "published (reel)",
+      "ig_media_id": "18171770695494993",
+      "ig_user": "nixspeech",
+      "ig_photo": "published",
+      "ig_photo_id": "18375664678247265",
       "dsp": "off — DSP_PACK=0 — streaming packs off"
     }
   }

@@ -1,19 +1,28 @@
-# 📋 receipt · EP.127 · 2026-12-30
+# 📋 receipt · EP.127 · 2026-12-31
 
 | | |
 |---|---|
-| track | **midnight incisor** (velvet_fang) |
-| mode | dry_run · short |
-| youtube | — · short: — |
+| track | **wet silk intercom** (velvet_fang) |
+| mode | publish · short |
+| youtube | — · short: https://youtu.be/yxnBFG6urUs |
 | multipost dial | `fb,tt,ig` |
-| took | 1069.6 s |
-| run | https://github.com/holymusic1020/yt__songs_a_cong_collections_of_Public_songs_i_liked/actions/runs/52833668322 @ 93f7aae |
+| took | 1261.1 s |
+| run | https://github.com/holymusic1020/yt__songs_a_cong_collections_of_Public_songs_i_liked/actions/runs/53011252066 @ 4af10ee |
 
 ## lanes
 
 | lane | result |
 |---|---|
 | dsp | off — DSP_PACK=0 — streaming packs off |
+| fb | published |
+| fb_reel_id | 122135079675453777 |
+| ig | published (reel) |
+| ig_media_id | 18171770695494993 |
+| ig_photo | published |
+| ig_photo_id | 18375664678247265 |
+| ig_user | nixspeech |
+| tiktok_publish_id | v_pub_file~v2-1.7725531388082128917 |
+| tt | uploaded → DRAFT (boss publishes in-app) |
 
 ## 🩺 lane audit
 
