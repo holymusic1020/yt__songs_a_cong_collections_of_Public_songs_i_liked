@@ -1655,18 +1655,6 @@
   ],
   "receipts": [
     {
-      "date": "2026-12-22",
-      "episode": 121,
-      "mode": "dry_run",
-      "kind": "short",
-      "genre": "drift_phonk",
-      "track": "asphalt embers",
-      "multipost_dial": "fb,tt,ig",
-      "lanes": {
-        "dsp": "off — DSP_PACK=0 — streaming packs off"
-      }
-    },
-    {
       "date": "2026-12-23",
       "episode": 121,
       "mode": "publish",
@@ -1891,6 +1879,18 @@
         "ig_user": "nixspeech",
         "ig_photo": "published",
         "ig_photo_id": "18375664678247265",
+        "dsp": "off — DSP_PACK=0 — streaming packs off"
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "episode": 128,
+      "mode": "dry_run",
+      "kind": "full",
+      "genre": "emo_rap",
+      "track": "cold microwave glow",
+      "multipost_dial": "fb,tt,ig",
+      "lanes": {
         "dsp": "off — DSP_PACK=0 — streaming packs off"
       }
     }
