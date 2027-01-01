@@ -1,34 +1,6 @@
 [
   {
     "date": "2026-12-10",
-    "episode": 107,
-    "mode": "publish",
-    "kind": "short",
-    "genre": "ashrise",
-    "track": "sodium hallway",
-    "multipost_dial": "fb,tt,ig",
-    "seconds": 1576.0,
-    "youtube": {
-      "video_id": null,
-      "short_id": "xCfeMIPG8zM",
-      "watch": null,
-      "short": "https://youtu.be/xCfeMIPG8zM"
-    },
-    "lanes": {
-      "fb": "published",
-      "fb_reel_id": "122131139391453777",
-      "tt": "uploaded → DRAFT (boss publishes in-app)",
-      "tiktok_publish_id": "v_pub_file~v2-1.7717473069417187380",
-      "ig": "published (reel)",
-      "ig_media_id": "18294344971290345",
-      "ig_user": "nixspeech",
-      "ig_photo": "published",
-      "ig_photo_id": "18131789887810072",
-      "dsp": "off — DSP_PACK=0 — streaming packs off"
-    }
-  },
-  {
-    "date": "2026-12-10",
     "episode": 108,
     "mode": "dry_run",
     "kind": "full",
@@ -975,6 +947,37 @@
       "short": null
     },
     "lanes": {
+      "dsp": "off — DSP_PACK=0 — streaming packs off"
+    }
+  },
+  {
+    "date": "2027-01-01",
+    "episode": 128,
+    "mode": "publish",
+    "kind": "full",
+    "genre": "emo_rap",
+    "track": "moonburn therapy",
+    "multipost_dial": "fb,tt,ig",
+    "seconds": 1408.2,
+    "youtube": {
+      "video_id": "pWSjQnDEieA",
+      "short_id": "xjb6gVqxlSY",
+      "watch": "https://youtu.be/pWSjQnDEieA",
+      "short": "https://youtu.be/xjb6gVqxlSY"
+    },
+    "lanes": {
+      "fb": "published",
+      "fb_reel_id": "122135233233453777",
+      "fb_video": "published",
+      "fb_video_id": "1198549026006735",
+      "tt": "uploaded → DRAFT (boss publishes in-app)",
+      "tiktok_publish_id": "v_pub_file~v2-1.7725907022222510098",
+      "ig": "published (reel)",
+      "ig_media_id": "18009062964021734",
+      "ig_user": "nixspeech",
+      "ig_video": "off — set MULTIPOST_IG_LONG=1 to also post the long video to IG",
+      "ig_photo": "published",
+      "ig_photo_id": "18654693295050280",
       "dsp": "off — DSP_PACK=0 — streaming packs off"
     }
   }
