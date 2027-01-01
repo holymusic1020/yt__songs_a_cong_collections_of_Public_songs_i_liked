@@ -1668,18 +1668,6 @@
   ],
   "receipts": [
     {
-      "date": "2026-12-23",
-      "episode": 122,
-      "mode": "dry_run",
-      "kind": "full",
-      "genre": "villain_pop",
-      "track": "petrol ballroom",
-      "multipost_dial": "fb,tt,ig",
-      "lanes": {
-        "dsp": "off — DSP_PACK=0 — streaming packs off"
-      }
-    },
-    {
       "date": "2026-12-24",
       "episode": 122,
       "mode": "publish",
@@ -1907,6 +1895,18 @@
         "ig_video": "off — set MULTIPOST_IG_LONG=1 to also post the long video to IG",
         "ig_photo": "published",
         "ig_photo_id": "18654693295050280",
+        "dsp": "off — DSP_PACK=0 — streaming packs off"
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "episode": 129,
+      "mode": "dry_run",
+      "kind": "short",
+      "genre": "templestep",
+      "track": "stairwell draft",
+      "multipost_dial": "fb,tt,ig",
+      "lanes": {
         "dsp": "off — DSP_PACK=0 — streaming packs off"
       }
     }
